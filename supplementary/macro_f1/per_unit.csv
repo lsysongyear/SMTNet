@@ -1,0 +1,1281 @@
+dataset,experiment,condition,unit,macro_f1
+PKU-EEG,baseline,CNN-LSTM (2015),sub-01,0.5388353344980685
+PKU-EEG,baseline,CNN-LSTM (2015),sub-02,0.561224039486197
+PKU-EEG,baseline,CNN-LSTM (2015),sub-03,0.5058289662666193
+PKU-EEG,baseline,CNN-LSTM (2015),sub-04,0.40461070260489174
+PKU-EEG,baseline,CNN-LSTM (2015),sub-05,0.5224001560769068
+PKU-EEG,baseline,CNN-LSTM (2015),sub-06,0.5711884728993297
+PKU-EEG,baseline,CNN-LSTM (2015),sub-07,0.47178759810905024
+PKU-EEG,baseline,CNN-LSTM (2015),sub-08,0.5157092884702238
+PKU-EEG,baseline,CNN-LSTM (2015),sub-09,0.5676188719707485
+PKU-EEG,baseline,CNN-LSTM (2015),sub-10,0.5737893445782729
+PKU-EEG,baseline,CNN-LSTM (2015),sub-11,0.5689719600804717
+PKU-EEG,baseline,CNN-LSTM (2015),sub-12,0.5204008140183893
+PKU-EEG,baseline,CNN-LSTM (2015),sub-13,0.5160165976749498
+PKU-EEG,baseline,CNN-LSTM (2015),sub-14,0.5161810513143763
+PKU-EEG,baseline,CNN-LSTM (2015),sub-15,0.4860253217071892
+PKU-EEG,baseline,CNN-LSTM (2015),sub-16,0.5298733953712988
+PKU-EEG,baseline,CNN-LSTM (2015),sub-17,0.3929460639802328
+PKU-EEG,baseline,CNN-LSTM (2015),sub-18,0.4535132699513823
+PKU-EEG,baseline,CNN-LSTM (2015),sub-19,0.5829297359185126
+PKU-EEG,baseline,CNN-LSTM (2015),sub-20,0.47710176305259816
+PKU-EEG,baseline,CNN-LSTM (2015),sub-21,0.5179749312526258
+PKU-EEG,baseline,CNN-LSTM (2015),sub-22,0.5649665749941052
+PKU-EEG,baseline,CNN-LSTM (2015),sub-23,0.5194069817804494
+PKU-EEG,baseline,CNN-LSTM (2015),sub-24,0.4868573487393641
+PKU-EEG,baseline,CNN-LSTM (2015),sub-25,0.5323410160396719
+SparrKULee,baseline,CNN-LSTM (2015),sub-001,0.49812326757158565
+SparrKULee,baseline,CNN-LSTM (2015),sub-002,0.532192115146909
+SparrKULee,baseline,CNN-LSTM (2015),sub-003,0.6051350748281076
+SparrKULee,baseline,CNN-LSTM (2015),sub-005,0.5127381490310867
+SparrKULee,baseline,CNN-LSTM (2015),sub-006,0.5549245491642105
+SparrKULee,baseline,CNN-LSTM (2015),sub-007,0.46372704423788424
+SparrKULee,baseline,CNN-LSTM (2015),sub-008,0.5641201143452506
+SparrKULee,baseline,CNN-LSTM (2015),sub-009,0.5983952276608717
+SparrKULee,baseline,CNN-LSTM (2015),sub-010,0.3433503054223047
+SparrKULee,baseline,CNN-LSTM (2015),sub-011,0.5020406104500204
+SparrKULee,baseline,CNN-LSTM (2015),sub-012,0.4988310763604762
+SparrKULee,baseline,CNN-LSTM (2015),sub-013,0.4544180032096439
+SparrKULee,baseline,CNN-LSTM (2015),sub-014,0.42857520973780694
+SparrKULee,baseline,CNN-LSTM (2015),sub-015,0.4925624918095712
+SparrKULee,baseline,CNN-LSTM (2015),sub-016,0.5335315994519156
+SparrKULee,baseline,CNN-LSTM (2015),sub-018,0.4543325860871318
+SparrKULee,baseline,CNN-LSTM (2015),sub-019,0.496231041495095
+SparrKULee,baseline,CNN-LSTM (2015),sub-020,0.5933681636890725
+SparrKULee,baseline,CNN-LSTM (2015),sub-021,0.4747496255529485
+SparrKULee,baseline,CNN-LSTM (2015),sub-022,0.5205743156532263
+SparrKULee,baseline,CNN-LSTM (2015),sub-023,0.5355467334406573
+SparrKULee,baseline,CNN-LSTM (2015),sub-024,0.5120452074995951
+SparrKULee,baseline,CNN-LSTM (2015),sub-026,0.5188535507420116
+SMN4Lang,baseline,CNN-LSTM (2015),sub-01,0.5857057507650034
+SMN4Lang,baseline,CNN-LSTM (2015),sub-02,0.5748909943023397
+SMN4Lang,baseline,CNN-LSTM (2015),sub-03,0.5674636142810112
+SMN4Lang,baseline,CNN-LSTM (2015),sub-04,0.5657116073293244
+SMN4Lang,baseline,CNN-LSTM (2015),sub-05,0.6267933050374119
+SMN4Lang,baseline,CNN-LSTM (2015),sub-06,0.5795327573920261
+SMN4Lang,baseline,CNN-LSTM (2015),sub-07,0.5516404172290077
+SMN4Lang,baseline,CNN-LSTM (2015),sub-08,0.5901989242721764
+SMN4Lang,baseline,CNN-LSTM (2015),sub-09,0.629922544638277
+SMN4Lang,baseline,CNN-LSTM (2015),sub-10,0.5906000842990746
+SMN4Lang,baseline,CNN-LSTM (2015),sub-11,0.6692620247345608
+SMN4Lang,baseline,CNN-LSTM (2015),sub-12,0.5948495039450478
+LibriBrain,baseline,CNN-LSTM (2015),split_42,0.7185046672821045
+LibriBrain,baseline,CNN-LSTM (2015),split_46,0.7321255207061768
+LibriBrain,baseline,CNN-LSTM (2015),split_43,0.7138998508453369
+LibriBrain,baseline,CNN-LSTM (2015),split_44,0.7070021033287048
+LibriBrain,baseline,CNN-LSTM (2015),split_45,0.7118861675262451
+PKU-EEG,baseline,DilatedConv (2016),sub-01,0.45365754769600186
+PKU-EEG,baseline,DilatedConv (2016),sub-02,0.49825030809050425
+PKU-EEG,baseline,DilatedConv (2016),sub-03,0.49953462507675067
+PKU-EEG,baseline,DilatedConv (2016),sub-04,0.4336558485588441
+PKU-EEG,baseline,DilatedConv (2016),sub-05,0.5108252223050253
+PKU-EEG,baseline,DilatedConv (2016),sub-06,0.5184358940521162
+PKU-EEG,baseline,DilatedConv (2016),sub-07,0.48760994906211613
+PKU-EEG,baseline,DilatedConv (2016),sub-08,0.514848703834279
+PKU-EEG,baseline,DilatedConv (2016),sub-09,0.5318825399617044
+PKU-EEG,baseline,DilatedConv (2016),sub-10,0.5208512962421608
+PKU-EEG,baseline,DilatedConv (2016),sub-11,0.5383503869445323
+PKU-EEG,baseline,DilatedConv (2016),sub-12,0.5249778746639371
+PKU-EEG,baseline,DilatedConv (2016),sub-13,0.470253374994228
+PKU-EEG,baseline,DilatedConv (2016),sub-14,0.47973563183661305
+PKU-EEG,baseline,DilatedConv (2016),sub-15,0.4247069744698486
+PKU-EEG,baseline,DilatedConv (2016),sub-16,0.49004700880740615
+PKU-EEG,baseline,DilatedConv (2016),sub-17,0.36767937558172575
+PKU-EEG,baseline,DilatedConv (2016),sub-18,0.5272206470273694
+PKU-EEG,baseline,DilatedConv (2016),sub-19,0.5260740324502544
+PKU-EEG,baseline,DilatedConv (2016),sub-20,0.4987040893673975
+PKU-EEG,baseline,DilatedConv (2016),sub-21,0.5116409678268525
+PKU-EEG,baseline,DilatedConv (2016),sub-22,0.5595277409015572
+PKU-EEG,baseline,DilatedConv (2016),sub-23,0.5125799247209153
+PKU-EEG,baseline,DilatedConv (2016),sub-24,0.5066774778501594
+PKU-EEG,baseline,DilatedConv (2016),sub-25,0.4977815935876513
+SparrKULee,baseline,DilatedConv (2016),sub-001,0.45922711980319314
+SparrKULee,baseline,DilatedConv (2016),sub-002,0.428624479526114
+SparrKULee,baseline,DilatedConv (2016),sub-003,0.5996334164234045
+SparrKULee,baseline,DilatedConv (2016),sub-005,0.4481202199483052
+SparrKULee,baseline,DilatedConv (2016),sub-006,0.5461618238255268
+SparrKULee,baseline,DilatedConv (2016),sub-007,0.43738706121489146
+SparrKULee,baseline,DilatedConv (2016),sub-008,0.5405608832135668
+SparrKULee,baseline,DilatedConv (2016),sub-009,0.5623543082172304
+SparrKULee,baseline,DilatedConv (2016),sub-010,0.2395356180267294
+SparrKULee,baseline,DilatedConv (2016),sub-011,0.42996912952239186
+SparrKULee,baseline,DilatedConv (2016),sub-012,0.3858156015741604
+SparrKULee,baseline,DilatedConv (2016),sub-013,0.40981264254144845
+SparrKULee,baseline,DilatedConv (2016),sub-014,0.5057453158799803
+SparrKULee,baseline,DilatedConv (2016),sub-015,0.4984275075523304
+SparrKULee,baseline,DilatedConv (2016),sub-016,0.4851521730853048
+SparrKULee,baseline,DilatedConv (2016),sub-018,0.23228209002354
+SparrKULee,baseline,DilatedConv (2016),sub-019,0.4978446600282581
+SparrKULee,baseline,DilatedConv (2016),sub-020,0.6308556802470902
+SparrKULee,baseline,DilatedConv (2016),sub-021,0.4080044655932034
+SparrKULee,baseline,DilatedConv (2016),sub-022,0.5206345503714933
+SparrKULee,baseline,DilatedConv (2016),sub-023,0.5279119926317212
+SparrKULee,baseline,DilatedConv (2016),sub-024,0.48931252369018247
+SparrKULee,baseline,DilatedConv (2016),sub-026,0.5129899749603765
+SMN4Lang,baseline,DilatedConv (2016),sub-01,0.5692710068733515
+SMN4Lang,baseline,DilatedConv (2016),sub-02,0.585851908060697
+SMN4Lang,baseline,DilatedConv (2016),sub-03,0.5612172897028606
+SMN4Lang,baseline,DilatedConv (2016),sub-04,0.5588618720419615
+SMN4Lang,baseline,DilatedConv (2016),sub-05,0.6539759386854507
+SMN4Lang,baseline,DilatedConv (2016),sub-06,0.6158994237111552
+SMN4Lang,baseline,DilatedConv (2016),sub-07,0.5541886448744223
+SMN4Lang,baseline,DilatedConv (2016),sub-08,0.6138406666920633
+SMN4Lang,baseline,DilatedConv (2016),sub-09,0.6507424466618388
+SMN4Lang,baseline,DilatedConv (2016),sub-10,0.6049331557521235
+SMN4Lang,baseline,DilatedConv (2016),sub-11,0.687598287771257
+SMN4Lang,baseline,DilatedConv (2016),sub-12,0.6002396208317833
+LibriBrain,baseline,DilatedConv (2016),split_42,0.7472209930419922
+LibriBrain,baseline,DilatedConv (2016),split_46,0.7566196918487549
+LibriBrain,baseline,DilatedConv (2016),split_43,0.7315274477005005
+LibriBrain,baseline,DilatedConv (2016),split_44,0.7366148233413696
+LibriBrain,baseline,DilatedConv (2016),split_45,0.735555112361908
+PKU-EEG,baseline,EEGConformer (2023),sub-01,0.49685107843955856
+PKU-EEG,baseline,EEGConformer (2023),sub-02,0.4937837142098142
+PKU-EEG,baseline,EEGConformer (2023),sub-03,0.5145462656776257
+PKU-EEG,baseline,EEGConformer (2023),sub-04,0.4020079352144372
+PKU-EEG,baseline,EEGConformer (2023),sub-05,0.43613941883299584
+PKU-EEG,baseline,EEGConformer (2023),sub-06,0.5147492818373598
+PKU-EEG,baseline,EEGConformer (2023),sub-07,0.4794200648796702
+PKU-EEG,baseline,EEGConformer (2023),sub-08,0.527953148242035
+PKU-EEG,baseline,EEGConformer (2023),sub-09,0.5147444893279017
+PKU-EEG,baseline,EEGConformer (2023),sub-10,0.529881018606418
+PKU-EEG,baseline,EEGConformer (2023),sub-11,0.5135845380537754
+PKU-EEG,baseline,EEGConformer (2023),sub-12,0.4703019870395667
+PKU-EEG,baseline,EEGConformer (2023),sub-13,0.5217647961331366
+PKU-EEG,baseline,EEGConformer (2023),sub-14,0.5010741180635474
+PKU-EEG,baseline,EEGConformer (2023),sub-15,0.47745319754193344
+PKU-EEG,baseline,EEGConformer (2023),sub-16,0.5288928899812444
+PKU-EEG,baseline,EEGConformer (2023),sub-17,0.46572383841007914
+PKU-EEG,baseline,EEGConformer (2023),sub-18,0.5185132699737429
+PKU-EEG,baseline,EEGConformer (2023),sub-19,0.5369308223244657
+PKU-EEG,baseline,EEGConformer (2023),sub-20,0.48490307731657745
+PKU-EEG,baseline,EEGConformer (2023),sub-21,0.5308368978130772
+PKU-EEG,baseline,EEGConformer (2023),sub-22,0.5561895500757601
+PKU-EEG,baseline,EEGConformer (2023),sub-23,0.496847874282484
+PKU-EEG,baseline,EEGConformer (2023),sub-24,0.5104346148543507
+PKU-EEG,baseline,EEGConformer (2023),sub-25,0.43885286357286324
+SparrKULee,baseline,EEGConformer (2023),sub-001,0.47476548035930255
+SparrKULee,baseline,EEGConformer (2023),sub-002,0.5391801646285661
+SparrKULee,baseline,EEGConformer (2023),sub-003,0.6060669324853869
+SparrKULee,baseline,EEGConformer (2023),sub-005,0.5937769873944536
+SparrKULee,baseline,EEGConformer (2023),sub-006,0.5844151106851765
+SparrKULee,baseline,EEGConformer (2023),sub-007,0.4791660313182317
+SparrKULee,baseline,EEGConformer (2023),sub-008,0.5676596679729199
+SparrKULee,baseline,EEGConformer (2023),sub-009,0.6667092386046777
+SparrKULee,baseline,EEGConformer (2023),sub-010,0.4747730379581676
+SparrKULee,baseline,EEGConformer (2023),sub-011,0.48236350305404024
+SparrKULee,baseline,EEGConformer (2023),sub-012,0.5276413134446354
+SparrKULee,baseline,EEGConformer (2023),sub-013,0.5534274114997865
+SparrKULee,baseline,EEGConformer (2023),sub-014,0.5422430250626559
+SparrKULee,baseline,EEGConformer (2023),sub-015,0.46910215237428676
+SparrKULee,baseline,EEGConformer (2023),sub-016,0.5481687635481725
+SparrKULee,baseline,EEGConformer (2023),sub-018,0.5015089466109537
+SparrKULee,baseline,EEGConformer (2023),sub-019,0.47760178105432183
+SparrKULee,baseline,EEGConformer (2023),sub-020,0.6078223390121288
+SparrKULee,baseline,EEGConformer (2023),sub-021,0.3714602944481753
+SparrKULee,baseline,EEGConformer (2023),sub-022,0.5014242173532938
+SparrKULee,baseline,EEGConformer (2023),sub-023,0.5449483788893057
+SparrKULee,baseline,EEGConformer (2023),sub-024,0.5120920294703133
+SparrKULee,baseline,EEGConformer (2023),sub-026,0.45811371985302474
+SMN4Lang,baseline,EEGConformer (2023),sub-01,0.5847924860223196
+SMN4Lang,baseline,EEGConformer (2023),sub-02,0.6094266079902422
+SMN4Lang,baseline,EEGConformer (2023),sub-03,0.5841196816952858
+SMN4Lang,baseline,EEGConformer (2023),sub-04,0.5806618935442576
+SMN4Lang,baseline,EEGConformer (2023),sub-05,0.682785738364978
+SMN4Lang,baseline,EEGConformer (2023),sub-06,0.6301409985062674
+SMN4Lang,baseline,EEGConformer (2023),sub-07,0.5922933381985349
+SMN4Lang,baseline,EEGConformer (2023),sub-08,0.6284812575850078
+SMN4Lang,baseline,EEGConformer (2023),sub-09,0.6576210813664772
+SMN4Lang,baseline,EEGConformer (2023),sub-10,0.6280717935328065
+SMN4Lang,baseline,EEGConformer (2023),sub-11,0.7213381740285573
+SMN4Lang,baseline,EEGConformer (2023),sub-12,0.6065937631078588
+LibriBrain,baseline,EEGConformer (2023),split_42,0.774406909942627
+LibriBrain,baseline,EEGConformer (2023),split_46,0.7931053042411804
+LibriBrain,baseline,EEGConformer (2023),split_43,0.7574738264083862
+LibriBrain,baseline,EEGConformer (2023),split_44,0.7731329202651978
+LibriBrain,baseline,EEGConformer (2023),split_45,0.7600321769714355
+PKU-EEG,baseline,AWaveNet (2023),sub-01,0.4937404353899009
+PKU-EEG,baseline,AWaveNet (2023),sub-02,0.5374215796600186
+PKU-EEG,baseline,AWaveNet (2023),sub-03,0.5720432943498527
+PKU-EEG,baseline,AWaveNet (2023),sub-04,0.5255557325897462
+PKU-EEG,baseline,AWaveNet (2023),sub-05,0.51910413618195
+PKU-EEG,baseline,AWaveNet (2023),sub-06,0.5845626830492227
+PKU-EEG,baseline,AWaveNet (2023),sub-07,0.49562771874324774
+PKU-EEG,baseline,AWaveNet (2023),sub-08,0.5373272630402361
+PKU-EEG,baseline,AWaveNet (2023),sub-09,0.5529144093430804
+PKU-EEG,baseline,AWaveNet (2023),sub-10,0.587364691635247
+PKU-EEG,baseline,AWaveNet (2023),sub-11,0.5519531789799175
+PKU-EEG,baseline,AWaveNet (2023),sub-12,0.5738290766438343
+PKU-EEG,baseline,AWaveNet (2023),sub-13,0.5447579220959924
+PKU-EEG,baseline,AWaveNet (2023),sub-14,0.5271429733098902
+PKU-EEG,baseline,AWaveNet (2023),sub-15,0.5215898612691636
+PKU-EEG,baseline,AWaveNet (2023),sub-16,0.5343985095634178
+PKU-EEG,baseline,AWaveNet (2023),sub-17,0.49388277945279146
+PKU-EEG,baseline,AWaveNet (2023),sub-18,0.5466655336460653
+PKU-EEG,baseline,AWaveNet (2023),sub-19,0.5469546096597416
+PKU-EEG,baseline,AWaveNet (2023),sub-20,0.5052719625396238
+PKU-EEG,baseline,AWaveNet (2023),sub-21,0.5516737067110252
+PKU-EEG,baseline,AWaveNet (2023),sub-22,0.6138027802781456
+PKU-EEG,baseline,AWaveNet (2023),sub-23,0.5610119052510907
+PKU-EEG,baseline,AWaveNet (2023),sub-24,0.5423421185602417
+PKU-EEG,baseline,AWaveNet (2023),sub-25,0.5331454251257692
+SparrKULee,baseline,AWaveNet (2023),sub-001,0.554870805098756
+SparrKULee,baseline,AWaveNet (2023),sub-002,0.5520383938176379
+SparrKULee,baseline,AWaveNet (2023),sub-003,0.659720451401222
+SparrKULee,baseline,AWaveNet (2023),sub-005,0.5522505055174165
+SparrKULee,baseline,AWaveNet (2023),sub-006,0.5828227364690749
+SparrKULee,baseline,AWaveNet (2023),sub-007,0.5376855119928295
+SparrKULee,baseline,AWaveNet (2023),sub-008,0.6208397831970005
+SparrKULee,baseline,AWaveNet (2023),sub-009,0.6303252193622482
+SparrKULee,baseline,AWaveNet (2023),sub-010,0.36934643463463174
+SparrKULee,baseline,AWaveNet (2023),sub-011,0.5295670728512967
+SparrKULee,baseline,AWaveNet (2023),sub-012,0.49274209927675494
+SparrKULee,baseline,AWaveNet (2023),sub-013,0.4936884262479192
+SparrKULee,baseline,AWaveNet (2023),sub-014,0.5411981307186461
+SparrKULee,baseline,AWaveNet (2023),sub-015,0.5155714121671557
+SparrKULee,baseline,AWaveNet (2023),sub-016,0.5376595887478268
+SparrKULee,baseline,AWaveNet (2023),sub-018,0.4591157511012618
+SparrKULee,baseline,AWaveNet (2023),sub-019,0.48178356570240505
+SparrKULee,baseline,AWaveNet (2023),sub-020,0.455085203440308
+SparrKULee,baseline,AWaveNet (2023),sub-021,0.4365241522264932
+SparrKULee,baseline,AWaveNet (2023),sub-022,0.5466687733468271
+SparrKULee,baseline,AWaveNet (2023),sub-023,0.5469326351952131
+SparrKULee,baseline,AWaveNet (2023),sub-024,0.5449875751119302
+SparrKULee,baseline,AWaveNet (2023),sub-026,0.5433009056561918
+SMN4Lang,baseline,AWaveNet (2023),sub-01,0.5963344048657991
+SMN4Lang,baseline,AWaveNet (2023),sub-02,0.6153502696926525
+SMN4Lang,baseline,AWaveNet (2023),sub-03,0.6161676970253109
+SMN4Lang,baseline,AWaveNet (2023),sub-04,0.59607836863917
+SMN4Lang,baseline,AWaveNet (2023),sub-05,0.6988134091864758
+SMN4Lang,baseline,AWaveNet (2023),sub-06,0.6452158038939892
+SMN4Lang,baseline,AWaveNet (2023),sub-07,0.6001206636500753
+SMN4Lang,baseline,AWaveNet (2023),sub-08,0.6460388538465496
+SMN4Lang,baseline,AWaveNet (2023),sub-09,0.6961076587720667
+SMN4Lang,baseline,AWaveNet (2023),sub-10,0.6528217546570327
+SMN4Lang,baseline,AWaveNet (2023),sub-11,0.7338765304487249
+SMN4Lang,baseline,AWaveNet (2023),sub-12,0.6383227494511694
+LibriBrain,baseline,AWaveNet (2023),split_42,0.8019075393676758
+LibriBrain,baseline,AWaveNet (2023),split_46,0.8048748970031738
+LibriBrain,baseline,AWaveNet (2023),split_43,0.7812009453773499
+LibriBrain,baseline,AWaveNet (2023),split_44,0.7892321348190308
+LibriBrain,baseline,AWaveNet (2023),split_45,0.7858320474624634
+PKU-EEG,baseline,CNN+TCN (2025),sub-01,0.5363467343018474
+PKU-EEG,baseline,CNN+TCN (2025),sub-02,0.5783850090961522
+PKU-EEG,baseline,CNN+TCN (2025),sub-03,0.5770800903896414
+PKU-EEG,baseline,CNN+TCN (2025),sub-04,0.5589523888799899
+PKU-EEG,baseline,CNN+TCN (2025),sub-05,0.6021301492789779
+PKU-EEG,baseline,CNN+TCN (2025),sub-06,0.6369101893633016
+PKU-EEG,baseline,CNN+TCN (2025),sub-07,0.5444640300512272
+PKU-EEG,baseline,CNN+TCN (2025),sub-08,0.5945785250502771
+PKU-EEG,baseline,CNN+TCN (2025),sub-09,0.6139501487198697
+PKU-EEG,baseline,CNN+TCN (2025),sub-10,0.6453763054598798
+PKU-EEG,baseline,CNN+TCN (2025),sub-11,0.6185877843595439
+PKU-EEG,baseline,CNN+TCN (2025),sub-12,0.5987212038263787
+PKU-EEG,baseline,CNN+TCN (2025),sub-13,0.6102852883541752
+PKU-EEG,baseline,CNN+TCN (2025),sub-14,0.6152040388058889
+PKU-EEG,baseline,CNN+TCN (2025),sub-15,0.5658384563813412
+PKU-EEG,baseline,CNN+TCN (2025),sub-16,0.5850293888177652
+PKU-EEG,baseline,CNN+TCN (2025),sub-17,0.5339272078267696
+PKU-EEG,baseline,CNN+TCN (2025),sub-18,0.6161512746560204
+PKU-EEG,baseline,CNN+TCN (2025),sub-19,0.6494139123146854
+PKU-EEG,baseline,CNN+TCN (2025),sub-20,0.5404732879937102
+PKU-EEG,baseline,CNN+TCN (2025),sub-21,0.6206367265435074
+PKU-EEG,baseline,CNN+TCN (2025),sub-22,0.6772911288563699
+PKU-EEG,baseline,CNN+TCN (2025),sub-23,0.6029068106570158
+PKU-EEG,baseline,CNN+TCN (2025),sub-24,0.5904391097793622
+PKU-EEG,baseline,CNN+TCN (2025),sub-25,0.5815599870388611
+SparrKULee,baseline,CNN+TCN (2025),sub-001,0.5200351349967531
+SparrKULee,baseline,CNN+TCN (2025),sub-002,0.5728143115696118
+SparrKULee,baseline,CNN+TCN (2025),sub-003,0.7107937395293882
+SparrKULee,baseline,CNN+TCN (2025),sub-005,0.5968311366255399
+SparrKULee,baseline,CNN+TCN (2025),sub-006,0.6344835375566497
+SparrKULee,baseline,CNN+TCN (2025),sub-007,0.5020861132715305
+SparrKULee,baseline,CNN+TCN (2025),sub-008,0.6376830673751894
+SparrKULee,baseline,CNN+TCN (2025),sub-009,0.629199123993585
+SparrKULee,baseline,CNN+TCN (2025),sub-010,0.42280197156027366
+SparrKULee,baseline,CNN+TCN (2025),sub-011,0.5222465205243763
+SparrKULee,baseline,CNN+TCN (2025),sub-012,0.5263393247661403
+SparrKULee,baseline,CNN+TCN (2025),sub-013,0.48397922470300087
+SparrKULee,baseline,CNN+TCN (2025),sub-014,0.5640488624753346
+SparrKULee,baseline,CNN+TCN (2025),sub-015,0.5260714987914772
+SparrKULee,baseline,CNN+TCN (2025),sub-016,0.564544792449192
+SparrKULee,baseline,CNN+TCN (2025),sub-018,0.5046510492555304
+SparrKULee,baseline,CNN+TCN (2025),sub-019,0.5592015568316359
+SparrKULee,baseline,CNN+TCN (2025),sub-020,0.4549291737667284
+SparrKULee,baseline,CNN+TCN (2025),sub-021,0.45261700904730484
+SparrKULee,baseline,CNN+TCN (2025),sub-022,0.5749808908840583
+SparrKULee,baseline,CNN+TCN (2025),sub-023,0.5933230314580438
+SparrKULee,baseline,CNN+TCN (2025),sub-024,0.5491164947504947
+SparrKULee,baseline,CNN+TCN (2025),sub-026,0.5210483707728519
+SMN4Lang,baseline,CNN+TCN (2025),sub-01,0.6575712438194603
+SMN4Lang,baseline,CNN+TCN (2025),sub-02,0.6813034831730571
+SMN4Lang,baseline,CNN+TCN (2025),sub-03,0.6846116840419593
+SMN4Lang,baseline,CNN+TCN (2025),sub-04,0.5909470612228713
+SMN4Lang,baseline,CNN+TCN (2025),sub-05,0.7436806509799618
+SMN4Lang,baseline,CNN+TCN (2025),sub-06,0.6460712188282359
+SMN4Lang,baseline,CNN+TCN (2025),sub-07,0.6479740928818297
+SMN4Lang,baseline,CNN+TCN (2025),sub-08,0.701795504535146
+SMN4Lang,baseline,CNN+TCN (2025),sub-09,0.7571280521827418
+SMN4Lang,baseline,CNN+TCN (2025),sub-10,0.6989235817658929
+SMN4Lang,baseline,CNN+TCN (2025),sub-11,0.7452238114174062
+SMN4Lang,baseline,CNN+TCN (2025),sub-12,0.6670952920475175
+LibriBrain,baseline,CNN+TCN (2025),split_42,0.8441469669342041
+LibriBrain,baseline,CNN+TCN (2025),split_46,0.8476054668426514
+LibriBrain,baseline,CNN+TCN (2025),split_43,0.8330534100532532
+LibriBrain,baseline,CNN+TCN (2025),split_44,0.8374295234680176
+LibriBrain,baseline,CNN+TCN (2025),split_45,0.8356049060821533
+PKU-EEG,baseline,SMTNet,sub-01,0.605603809448938
+PKU-EEG,baseline,SMTNet,sub-02,0.6678590791526485
+PKU-EEG,baseline,SMTNet,sub-03,0.6467192340389808
+PKU-EEG,baseline,SMTNet,sub-04,0.5888401504689108
+PKU-EEG,baseline,SMTNet,sub-05,0.6103305715351469
+PKU-EEG,baseline,SMTNet,sub-06,0.7019526703176762
+PKU-EEG,baseline,SMTNet,sub-07,0.561211573841248
+PKU-EEG,baseline,SMTNet,sub-08,0.620140738049012
+PKU-EEG,baseline,SMTNet,sub-09,0.6745958501532762
+PKU-EEG,baseline,SMTNet,sub-10,0.699120769637881
+PKU-EEG,baseline,SMTNet,sub-11,0.6663300779206067
+PKU-EEG,baseline,SMTNet,sub-12,0.6303381017891727
+PKU-EEG,baseline,SMTNet,sub-13,0.6183020524611296
+PKU-EEG,baseline,SMTNet,sub-14,0.6752403287916109
+PKU-EEG,baseline,SMTNet,sub-15,0.5828940157330579
+PKU-EEG,baseline,SMTNet,sub-16,0.6373075014717318
+PKU-EEG,baseline,SMTNet,sub-17,0.5298211147979028
+PKU-EEG,baseline,SMTNet,sub-18,0.6657502702209958
+PKU-EEG,baseline,SMTNet,sub-19,0.7266832948285592
+PKU-EEG,baseline,SMTNet,sub-20,0.5878201184731615
+PKU-EEG,baseline,SMTNet,sub-21,0.6617036284863274
+PKU-EEG,baseline,SMTNet,sub-22,0.7129552334944751
+PKU-EEG,baseline,SMTNet,sub-23,0.6256809247713451
+PKU-EEG,baseline,SMTNet,sub-24,0.6490327708323644
+PKU-EEG,baseline,SMTNet,sub-25,0.6334804657736597
+SparrKULee,baseline,SMTNet,sub-001,0.5786545677417316
+SparrKULee,baseline,SMTNet,sub-002,0.5583309680158413
+SparrKULee,baseline,SMTNet,sub-003,0.7209062381882483
+SparrKULee,baseline,SMTNet,sub-005,0.6655392903553274
+SparrKULee,baseline,SMTNet,sub-006,0.6491323439986738
+SparrKULee,baseline,SMTNet,sub-007,0.5592134331371467
+SparrKULee,baseline,SMTNet,sub-008,0.6805664434767964
+SparrKULee,baseline,SMTNet,sub-009,0.7433335516071276
+SparrKULee,baseline,SMTNet,sub-010,0.5166202433144672
+SparrKULee,baseline,SMTNet,sub-011,0.5062314340537954
+SparrKULee,baseline,SMTNet,sub-012,0.5457216852000372
+SparrKULee,baseline,SMTNet,sub-013,0.5968623888097828
+SparrKULee,baseline,SMTNet,sub-014,0.5852115241074082
+SparrKULee,baseline,SMTNet,sub-015,0.5249782139906753
+SparrKULee,baseline,SMTNet,sub-016,0.6034620211265228
+SparrKULee,baseline,SMTNet,sub-018,0.48867920860816527
+SparrKULee,baseline,SMTNet,sub-019,0.5627668585348672
+SparrKULee,baseline,SMTNet,sub-020,0.6457716324304641
+SparrKULee,baseline,SMTNet,sub-021,0.5198604457218243
+SparrKULee,baseline,SMTNet,sub-022,0.597516072898001
+SparrKULee,baseline,SMTNet,sub-023,0.6021883906217169
+SparrKULee,baseline,SMTNet,sub-024,0.5079552777184202
+SparrKULee,baseline,SMTNet,sub-026,0.5075927544607837
+SMN4Lang,baseline,SMTNet,sub-01,0.6784208495401254
+SMN4Lang,baseline,SMTNet,sub-02,0.6947031026026675
+SMN4Lang,baseline,SMTNet,sub-03,0.702274974035912
+SMN4Lang,baseline,SMTNet,sub-04,0.5917062420129332
+SMN4Lang,baseline,SMTNet,sub-05,0.7552085068246013
+SMN4Lang,baseline,SMTNet,sub-06,0.6668057572168328
+SMN4Lang,baseline,SMTNet,sub-07,0.635695197667169
+SMN4Lang,baseline,SMTNet,sub-08,0.7239030027726577
+SMN4Lang,baseline,SMTNet,sub-09,0.7699750624102799
+SMN4Lang,baseline,SMTNet,sub-10,0.7161155517731634
+SMN4Lang,baseline,SMTNet,sub-11,0.7707565285354193
+SMN4Lang,baseline,SMTNet,sub-12,0.6733938023038557
+LibriBrain,baseline,SMTNet,split_42,0.8517208695411682
+LibriBrain,baseline,SMTNet,split_46,0.8542256355285645
+LibriBrain,baseline,SMTNet,split_43,0.8401064872741699
+LibriBrain,baseline,SMTNet,split_44,0.8435680866241455
+LibriBrain,baseline,SMTNet,split_45,0.8426762223243713
+PKU-EEG,ablation,w/o Spatial Projection,sub-01,0.5570882028810935
+PKU-EEG,ablation,w/o Spatial Projection,sub-02,0.6313825437277466
+PKU-EEG,ablation,w/o Spatial Projection,sub-03,0.5885312071662561
+PKU-EEG,ablation,w/o Spatial Projection,sub-04,0.5505687952341914
+PKU-EEG,ablation,w/o Spatial Projection,sub-05,0.5765870606819177
+PKU-EEG,ablation,w/o Spatial Projection,sub-06,0.6568963287382531
+PKU-EEG,ablation,w/o Spatial Projection,sub-07,0.5579731546830389
+PKU-EEG,ablation,w/o Spatial Projection,sub-08,0.6369328564062965
+PKU-EEG,ablation,w/o Spatial Projection,sub-09,0.6375069884677074
+PKU-EEG,ablation,w/o Spatial Projection,sub-10,0.6371121616353095
+PKU-EEG,ablation,w/o Spatial Projection,sub-11,0.6445653725212424
+PKU-EEG,ablation,w/o Spatial Projection,sub-12,0.638408175572915
+PKU-EEG,ablation,w/o Spatial Projection,sub-13,0.5997365299684543
+PKU-EEG,ablation,w/o Spatial Projection,sub-14,0.638993289874191
+PKU-EEG,ablation,w/o Spatial Projection,sub-15,0.5809058606866947
+PKU-EEG,ablation,w/o Spatial Projection,sub-16,0.6172814284289597
+PKU-EEG,ablation,w/o Spatial Projection,sub-17,0.545236455363063
+PKU-EEG,ablation,w/o Spatial Projection,sub-18,0.6347147243646925
+PKU-EEG,ablation,w/o Spatial Projection,sub-19,0.7069398283081364
+PKU-EEG,ablation,w/o Spatial Projection,sub-20,0.5256901704369155
+PKU-EEG,ablation,w/o Spatial Projection,sub-21,0.6308996908523852
+PKU-EEG,ablation,w/o Spatial Projection,sub-22,0.6767607476257063
+PKU-EEG,ablation,w/o Spatial Projection,sub-23,0.614716949572624
+PKU-EEG,ablation,w/o Spatial Projection,sub-24,0.6188420947294884
+PKU-EEG,ablation,w/o Spatial Projection,sub-25,0.5547756473041695
+SparrKULee,ablation,w/o Spatial Projection,sub-001,0.5499144941024752
+SparrKULee,ablation,w/o Spatial Projection,sub-002,0.5909843834659033
+SparrKULee,ablation,w/o Spatial Projection,sub-003,0.674862940149171
+SparrKULee,ablation,w/o Spatial Projection,sub-005,0.6296764064937186
+SparrKULee,ablation,w/o Spatial Projection,sub-006,0.6366455773411437
+SparrKULee,ablation,w/o Spatial Projection,sub-007,0.565733219291847
+SparrKULee,ablation,w/o Spatial Projection,sub-008,0.6498982621582474
+SparrKULee,ablation,w/o Spatial Projection,sub-009,0.7239155348202017
+SparrKULee,ablation,w/o Spatial Projection,sub-010,0.5395853121686137
+SparrKULee,ablation,w/o Spatial Projection,sub-011,0.514470472903652
+SparrKULee,ablation,w/o Spatial Projection,sub-012,0.5176907304291938
+SparrKULee,ablation,w/o Spatial Projection,sub-013,0.5566273014786786
+SparrKULee,ablation,w/o Spatial Projection,sub-014,0.5481607565186846
+SparrKULee,ablation,w/o Spatial Projection,sub-015,0.22710026320034465
+SparrKULee,ablation,w/o Spatial Projection,sub-016,0.60480182680554
+SparrKULee,ablation,w/o Spatial Projection,sub-018,0.2982652783203169
+SparrKULee,ablation,w/o Spatial Projection,sub-019,0.5536343928230272
+SparrKULee,ablation,w/o Spatial Projection,sub-020,0.5970358772407378
+SparrKULee,ablation,w/o Spatial Projection,sub-021,0.2709951462530758
+SparrKULee,ablation,w/o Spatial Projection,sub-022,0.5983782736245499
+SparrKULee,ablation,w/o Spatial Projection,sub-023,0.5901645977769725
+SparrKULee,ablation,w/o Spatial Projection,sub-024,0.5533186634810694
+SparrKULee,ablation,w/o Spatial Projection,sub-026,0.5060898083376609
+SMN4Lang,ablation,w/o Spatial Projection,sub-01,0.626078667595117
+SMN4Lang,ablation,w/o Spatial Projection,sub-02,0.6348958731584242
+SMN4Lang,ablation,w/o Spatial Projection,sub-03,0.6535280376110264
+SMN4Lang,ablation,w/o Spatial Projection,sub-04,0.5696100979243819
+SMN4Lang,ablation,w/o Spatial Projection,sub-05,0.7415174966203836
+SMN4Lang,ablation,w/o Spatial Projection,sub-06,0.6046274038167866
+SMN4Lang,ablation,w/o Spatial Projection,sub-07,0.6397631460838875
+SMN4Lang,ablation,w/o Spatial Projection,sub-08,0.7010432778759905
+SMN4Lang,ablation,w/o Spatial Projection,sub-09,0.7203645707930417
+SMN4Lang,ablation,w/o Spatial Projection,sub-10,0.6476659493668501
+SMN4Lang,ablation,w/o Spatial Projection,sub-11,0.7677797988677982
+SMN4Lang,ablation,w/o Spatial Projection,sub-12,0.6290338949173789
+PKU-EEG,ablation,w/o MultiScale Conv,sub-01,0.5888063993270307
+PKU-EEG,ablation,w/o MultiScale Conv,sub-02,0.6591816830126537
+PKU-EEG,ablation,w/o MultiScale Conv,sub-03,0.659906123538337
+PKU-EEG,ablation,w/o MultiScale Conv,sub-04,0.5928664147365157
+PKU-EEG,ablation,w/o MultiScale Conv,sub-05,0.6186016636473259
+PKU-EEG,ablation,w/o MultiScale Conv,sub-06,0.7077729131500087
+PKU-EEG,ablation,w/o MultiScale Conv,sub-07,0.567608912979767
+PKU-EEG,ablation,w/o MultiScale Conv,sub-08,0.6455330917624298
+PKU-EEG,ablation,w/o MultiScale Conv,sub-09,0.6752122211999186
+PKU-EEG,ablation,w/o MultiScale Conv,sub-10,0.704098053181399
+PKU-EEG,ablation,w/o MultiScale Conv,sub-11,0.6692369211849548
+PKU-EEG,ablation,w/o MultiScale Conv,sub-12,0.6499322243803974
+PKU-EEG,ablation,w/o MultiScale Conv,sub-13,0.6126701088070341
+PKU-EEG,ablation,w/o MultiScale Conv,sub-14,0.6307219554303312
+PKU-EEG,ablation,w/o MultiScale Conv,sub-15,0.6231561041608726
+PKU-EEG,ablation,w/o MultiScale Conv,sub-16,0.6390248361443838
+PKU-EEG,ablation,w/o MultiScale Conv,sub-17,0.5481690164575712
+PKU-EEG,ablation,w/o MultiScale Conv,sub-18,0.6673409432093154
+PKU-EEG,ablation,w/o MultiScale Conv,sub-19,0.7114371509680546
+PKU-EEG,ablation,w/o MultiScale Conv,sub-20,0.5810558969929186
+PKU-EEG,ablation,w/o MultiScale Conv,sub-21,0.6664924656762587
+PKU-EEG,ablation,w/o MultiScale Conv,sub-22,0.7057165537218774
+PKU-EEG,ablation,w/o MultiScale Conv,sub-23,0.6281563604033578
+PKU-EEG,ablation,w/o MultiScale Conv,sub-24,0.6417463906104185
+PKU-EEG,ablation,w/o MultiScale Conv,sub-25,0.6302548628138778
+SparrKULee,ablation,w/o MultiScale Conv,sub-001,0.4103421070417654
+SparrKULee,ablation,w/o MultiScale Conv,sub-002,0.5069490175724072
+SparrKULee,ablation,w/o MultiScale Conv,sub-003,0.7247854039322431
+SparrKULee,ablation,w/o MultiScale Conv,sub-005,0.3544208621235
+SparrKULee,ablation,w/o MultiScale Conv,sub-006,0.39321913811651543
+SparrKULee,ablation,w/o MultiScale Conv,sub-007,0.29457765508268074
+SparrKULee,ablation,w/o MultiScale Conv,sub-008,0.6879410323444879
+SparrKULee,ablation,w/o MultiScale Conv,sub-009,0.7675403252660732
+SparrKULee,ablation,w/o MultiScale Conv,sub-010,0.5030873112710597
+SparrKULee,ablation,w/o MultiScale Conv,sub-011,0.502239727538883
+SparrKULee,ablation,w/o MultiScale Conv,sub-012,0.38066189864821287
+SparrKULee,ablation,w/o MultiScale Conv,sub-013,0.5977254580626534
+SparrKULee,ablation,w/o MultiScale Conv,sub-014,0.567385124558067
+SparrKULee,ablation,w/o MultiScale Conv,sub-015,0.5033682473036318
+SparrKULee,ablation,w/o MultiScale Conv,sub-016,0.47297081589880885
+SparrKULee,ablation,w/o MultiScale Conv,sub-018,0.46387838905507406
+SparrKULee,ablation,w/o MultiScale Conv,sub-019,0.5009247454950038
+SparrKULee,ablation,w/o MultiScale Conv,sub-020,0.49630088761701296
+SparrKULee,ablation,w/o MultiScale Conv,sub-021,0.4974342079271697
+SparrKULee,ablation,w/o MultiScale Conv,sub-022,0.6162508787840781
+SparrKULee,ablation,w/o MultiScale Conv,sub-023,0.5871584376610595
+SparrKULee,ablation,w/o MultiScale Conv,sub-024,0.5109701563359678
+SparrKULee,ablation,w/o MultiScale Conv,sub-026,0.3036941744609797
+SMN4Lang,ablation,w/o MultiScale Conv,sub-01,0.6439322156543487
+SMN4Lang,ablation,w/o MultiScale Conv,sub-02,0.6676070042740829
+SMN4Lang,ablation,w/o MultiScale Conv,sub-03,0.7031050740365852
+SMN4Lang,ablation,w/o MultiScale Conv,sub-04,0.5722443313068876
+SMN4Lang,ablation,w/o MultiScale Conv,sub-05,0.7422358131698211
+SMN4Lang,ablation,w/o MultiScale Conv,sub-06,0.6469076446510087
+SMN4Lang,ablation,w/o MultiScale Conv,sub-07,0.66382567038504
+SMN4Lang,ablation,w/o MultiScale Conv,sub-08,0.7256079991468007
+SMN4Lang,ablation,w/o MultiScale Conv,sub-09,0.7575448042205224
+SMN4Lang,ablation,w/o MultiScale Conv,sub-10,0.6957643818903325
+SMN4Lang,ablation,w/o MultiScale Conv,sub-11,0.7653326151935155
+SMN4Lang,ablation,w/o MultiScale Conv,sub-12,0.6450705796379628
+LibriBrain,ablation,w/o MultiScale Conv,split_42,0.8452085852622986
+LibriBrain,ablation,w/o MultiScale Conv,split_46,0.851665735244751
+LibriBrain,ablation,w/o MultiScale Conv,split_43,0.8352407217025757
+LibriBrain,ablation,w/o MultiScale Conv,split_44,0.8387131690979004
+LibriBrain,ablation,w/o MultiScale Conv,split_45,0.8405182957649231
+PKU-EEG,ablation,w/o BrainMagick Block,sub-01,0.5759749334496955
+PKU-EEG,ablation,w/o BrainMagick Block,sub-02,0.6680770510534406
+PKU-EEG,ablation,w/o BrainMagick Block,sub-03,0.6497061756505834
+PKU-EEG,ablation,w/o BrainMagick Block,sub-04,0.5816133799762992
+PKU-EEG,ablation,w/o BrainMagick Block,sub-05,0.6190654106816278
+PKU-EEG,ablation,w/o BrainMagick Block,sub-06,0.7197899610165175
+PKU-EEG,ablation,w/o BrainMagick Block,sub-07,0.551982674741777
+PKU-EEG,ablation,w/o BrainMagick Block,sub-08,0.6253439754438372
+PKU-EEG,ablation,w/o BrainMagick Block,sub-09,0.6686783484511138
+PKU-EEG,ablation,w/o BrainMagick Block,sub-10,0.6994409879121619
+PKU-EEG,ablation,w/o BrainMagick Block,sub-11,0.6844803093307775
+PKU-EEG,ablation,w/o BrainMagick Block,sub-12,0.6241922155571709
+PKU-EEG,ablation,w/o BrainMagick Block,sub-13,0.6118110776517922
+PKU-EEG,ablation,w/o BrainMagick Block,sub-14,0.6761993696263874
+PKU-EEG,ablation,w/o BrainMagick Block,sub-15,0.6171541354987031
+PKU-EEG,ablation,w/o BrainMagick Block,sub-16,0.6439999242932248
+PKU-EEG,ablation,w/o BrainMagick Block,sub-17,0.5635864344914657
+PKU-EEG,ablation,w/o BrainMagick Block,sub-18,0.6387091644045859
+PKU-EEG,ablation,w/o BrainMagick Block,sub-19,0.6996553891458102
+PKU-EEG,ablation,w/o BrainMagick Block,sub-20,0.5762423402618264
+PKU-EEG,ablation,w/o BrainMagick Block,sub-21,0.6517335054449237
+PKU-EEG,ablation,w/o BrainMagick Block,sub-22,0.723967315444278
+PKU-EEG,ablation,w/o BrainMagick Block,sub-23,0.6154114960584303
+PKU-EEG,ablation,w/o BrainMagick Block,sub-24,0.6220263309730567
+PKU-EEG,ablation,w/o BrainMagick Block,sub-25,0.6274911123422572
+SparrKULee,ablation,w/o BrainMagick Block,sub-001,0.5584791961195429
+SparrKULee,ablation,w/o BrainMagick Block,sub-002,0.6106278759512633
+SparrKULee,ablation,w/o BrainMagick Block,sub-003,0.7327640166215771
+SparrKULee,ablation,w/o BrainMagick Block,sub-005,0.6213389631076502
+SparrKULee,ablation,w/o BrainMagick Block,sub-006,0.6561120641989713
+SparrKULee,ablation,w/o BrainMagick Block,sub-007,0.5326568845536526
+SparrKULee,ablation,w/o BrainMagick Block,sub-008,0.6989098673421887
+SparrKULee,ablation,w/o BrainMagick Block,sub-009,0.7092279892653203
+SparrKULee,ablation,w/o BrainMagick Block,sub-010,0.49889160055434295
+SparrKULee,ablation,w/o BrainMagick Block,sub-011,0.513029396933188
+SparrKULee,ablation,w/o BrainMagick Block,sub-012,0.5625740774035947
+SparrKULee,ablation,w/o BrainMagick Block,sub-013,0.5423544935882869
+SparrKULee,ablation,w/o BrainMagick Block,sub-014,0.615628958488925
+SparrKULee,ablation,w/o BrainMagick Block,sub-015,0.5375095692808856
+SparrKULee,ablation,w/o BrainMagick Block,sub-016,0.5978512916507668
+SparrKULee,ablation,w/o BrainMagick Block,sub-018,0.37874748203445796
+SparrKULee,ablation,w/o BrainMagick Block,sub-019,0.5676419997448787
+SparrKULee,ablation,w/o BrainMagick Block,sub-020,0.6377806837736512
+SparrKULee,ablation,w/o BrainMagick Block,sub-021,0.5128324326732563
+SparrKULee,ablation,w/o BrainMagick Block,sub-022,0.6208029714940269
+SparrKULee,ablation,w/o BrainMagick Block,sub-023,0.5773959698276935
+SparrKULee,ablation,w/o BrainMagick Block,sub-024,0.5274236076280779
+SparrKULee,ablation,w/o BrainMagick Block,sub-026,0.5601043397982185
+SMN4Lang,ablation,w/o BrainMagick Block,sub-01,0.6560297300028719
+SMN4Lang,ablation,w/o BrainMagick Block,sub-02,0.6874593631096364
+SMN4Lang,ablation,w/o BrainMagick Block,sub-03,0.6921188644494093
+SMN4Lang,ablation,w/o BrainMagick Block,sub-04,0.6020183323512726
+SMN4Lang,ablation,w/o BrainMagick Block,sub-05,0.7538775513321487
+SMN4Lang,ablation,w/o BrainMagick Block,sub-06,0.6539316256727425
+SMN4Lang,ablation,w/o BrainMagick Block,sub-07,0.6822747907902309
+SMN4Lang,ablation,w/o BrainMagick Block,sub-08,0.6997784515995765
+SMN4Lang,ablation,w/o BrainMagick Block,sub-09,0.7451300922920852
+SMN4Lang,ablation,w/o BrainMagick Block,sub-10,0.695998088266937
+SMN4Lang,ablation,w/o BrainMagick Block,sub-11,0.7554917849591132
+SMN4Lang,ablation,w/o BrainMagick Block,sub-12,0.6561998669097266
+LibriBrain,ablation,w/o BrainMagick Block,split_42,0.8484023809432983
+LibriBrain,ablation,w/o BrainMagick Block,split_46,0.8565821647644043
+LibriBrain,ablation,w/o BrainMagick Block,split_43,0.8353747129440308
+LibriBrain,ablation,w/o BrainMagick Block,split_44,0.8439640998840332
+LibriBrain,ablation,w/o BrainMagick Block,split_45,0.8394962549209595
+PKU-EEG,ablation,Full Model,sub-01,0.605603809448938
+PKU-EEG,ablation,Full Model,sub-02,0.6678590791526485
+PKU-EEG,ablation,Full Model,sub-03,0.6467192340389808
+PKU-EEG,ablation,Full Model,sub-04,0.5888401504689108
+PKU-EEG,ablation,Full Model,sub-05,0.6103305715351469
+PKU-EEG,ablation,Full Model,sub-06,0.7019526703176762
+PKU-EEG,ablation,Full Model,sub-07,0.561211573841248
+PKU-EEG,ablation,Full Model,sub-08,0.620140738049012
+PKU-EEG,ablation,Full Model,sub-09,0.6745958501532762
+PKU-EEG,ablation,Full Model,sub-10,0.699120769637881
+PKU-EEG,ablation,Full Model,sub-11,0.6663300779206067
+PKU-EEG,ablation,Full Model,sub-12,0.6303381017891727
+PKU-EEG,ablation,Full Model,sub-13,0.6183020524611296
+PKU-EEG,ablation,Full Model,sub-14,0.6752403287916109
+PKU-EEG,ablation,Full Model,sub-15,0.5828940157330579
+PKU-EEG,ablation,Full Model,sub-16,0.6373075014717318
+PKU-EEG,ablation,Full Model,sub-17,0.5298211147979028
+PKU-EEG,ablation,Full Model,sub-18,0.6657502702209958
+PKU-EEG,ablation,Full Model,sub-19,0.7266832948285592
+PKU-EEG,ablation,Full Model,sub-20,0.5878201184731615
+PKU-EEG,ablation,Full Model,sub-21,0.6617036284863274
+PKU-EEG,ablation,Full Model,sub-22,0.7129552334944751
+PKU-EEG,ablation,Full Model,sub-23,0.6256809247713451
+PKU-EEG,ablation,Full Model,sub-24,0.6490327708323644
+PKU-EEG,ablation,Full Model,sub-25,0.6334804657736597
+SparrKULee,ablation,Full Model,sub-001,0.5786545677417316
+SparrKULee,ablation,Full Model,sub-002,0.5583309680158413
+SparrKULee,ablation,Full Model,sub-003,0.7209062381882483
+SparrKULee,ablation,Full Model,sub-005,0.6655392903553274
+SparrKULee,ablation,Full Model,sub-006,0.6491323439986738
+SparrKULee,ablation,Full Model,sub-007,0.5592134331371467
+SparrKULee,ablation,Full Model,sub-008,0.6805664434767964
+SparrKULee,ablation,Full Model,sub-009,0.7433335516071276
+SparrKULee,ablation,Full Model,sub-010,0.5166202433144672
+SparrKULee,ablation,Full Model,sub-011,0.5062314340537954
+SparrKULee,ablation,Full Model,sub-012,0.5457216852000372
+SparrKULee,ablation,Full Model,sub-013,0.5968623888097828
+SparrKULee,ablation,Full Model,sub-014,0.5852115241074082
+SparrKULee,ablation,Full Model,sub-015,0.5249782139906753
+SparrKULee,ablation,Full Model,sub-016,0.6034620211265228
+SparrKULee,ablation,Full Model,sub-018,0.48867920860816527
+SparrKULee,ablation,Full Model,sub-019,0.5627668585348672
+SparrKULee,ablation,Full Model,sub-020,0.6457716324304641
+SparrKULee,ablation,Full Model,sub-021,0.5198604457218243
+SparrKULee,ablation,Full Model,sub-022,0.597516072898001
+SparrKULee,ablation,Full Model,sub-023,0.6021883906217169
+SparrKULee,ablation,Full Model,sub-024,0.5079552777184202
+SparrKULee,ablation,Full Model,sub-026,0.5075927544607837
+SMN4Lang,ablation,Full Model,sub-01,0.6784208495401254
+SMN4Lang,ablation,Full Model,sub-02,0.6947031026026675
+SMN4Lang,ablation,Full Model,sub-03,0.702274974035912
+SMN4Lang,ablation,Full Model,sub-04,0.5917062420129332
+SMN4Lang,ablation,Full Model,sub-05,0.7552085068246013
+SMN4Lang,ablation,Full Model,sub-06,0.6668057572168328
+SMN4Lang,ablation,Full Model,sub-07,0.635695197667169
+SMN4Lang,ablation,Full Model,sub-08,0.7239030027726577
+SMN4Lang,ablation,Full Model,sub-09,0.7699750624102799
+SMN4Lang,ablation,Full Model,sub-10,0.7161155517731634
+SMN4Lang,ablation,Full Model,sub-11,0.7707565285354193
+SMN4Lang,ablation,Full Model,sub-12,0.6733938023038557
+LibriBrain,ablation,Full Model,split_42,0.8517208695411682
+LibriBrain,ablation,Full Model,split_46,0.8542256355285645
+LibriBrain,ablation,Full Model,split_43,0.8401064872741699
+LibriBrain,ablation,Full Model,split_44,0.8435680866241455
+LibriBrain,ablation,Full Model,split_45,0.8426762223243713
+PKU-EEG,scaling,5,sub-01,0.5472000858549135
+PKU-EEG,scaling,5,sub-02,0.6033493136882513
+PKU-EEG,scaling,5,sub-03,0.5809335227904624
+PKU-EEG,scaling,5,sub-04,0.5182981855438544
+PKU-EEG,scaling,5,sub-05,0.5689595986776309
+PKU-EEG,scaling,5,sub-06,0.6076032436595441
+PKU-EEG,scaling,5,sub-07,0.5441980731688685
+PKU-EEG,scaling,5,sub-08,0.5710011162295121
+PKU-EEG,scaling,5,sub-09,0.6552154814366289
+PKU-EEG,scaling,5,sub-10,0.6202507694683187
+PKU-EEG,scaling,5,sub-11,0.6130809660634222
+PKU-EEG,scaling,5,sub-12,0.6060499202743218
+PKU-EEG,scaling,5,sub-13,0.572274122397002
+PKU-EEG,scaling,5,sub-14,0.5721883342325743
+PKU-EEG,scaling,5,sub-15,0.5623195835275822
+PKU-EEG,scaling,5,sub-16,0.5562742852247065
+PKU-EEG,scaling,5,sub-17,0.5360919660930838
+PKU-EEG,scaling,5,sub-18,0.627695314084049
+PKU-EEG,scaling,5,sub-19,0.6968562414106724
+PKU-EEG,scaling,5,sub-20,0.5564982622141688
+PKU-EEG,scaling,5,sub-21,0.5731387783618246
+PKU-EEG,scaling,5,sub-22,0.6227640466612089
+PKU-EEG,scaling,5,sub-23,0.6010435855052068
+PKU-EEG,scaling,5,sub-24,0.5799368967736883
+PKU-EEG,scaling,5,sub-25,0.5585571674101053
+PKU-EEG,scaling,10,sub-01,0.5476866986095746
+PKU-EEG,scaling,10,sub-02,0.6200828581557537
+PKU-EEG,scaling,10,sub-03,0.5843425754278739
+PKU-EEG,scaling,10,sub-04,0.5426997095763573
+PKU-EEG,scaling,10,sub-05,0.5577550231738768
+PKU-EEG,scaling,10,sub-06,0.6363272504086337
+PKU-EEG,scaling,10,sub-07,0.5627632028618955
+PKU-EEG,scaling,10,sub-08,0.5760370148122478
+PKU-EEG,scaling,10,sub-09,0.6443926289692183
+PKU-EEG,scaling,10,sub-10,0.638856597889583
+PKU-EEG,scaling,10,sub-11,0.6450248255433496
+PKU-EEG,scaling,10,sub-12,0.5750491126092991
+PKU-EEG,scaling,10,sub-13,0.5872929121877487
+PKU-EEG,scaling,10,sub-14,0.5954661870503286
+PKU-EEG,scaling,10,sub-15,0.6001425774913509
+PKU-EEG,scaling,10,sub-16,0.5933868783881371
+PKU-EEG,scaling,10,sub-17,0.5321773331343455
+PKU-EEG,scaling,10,sub-18,0.6373727087955969
+PKU-EEG,scaling,10,sub-19,0.6813030223393787
+PKU-EEG,scaling,10,sub-20,0.5417534811454885
+PKU-EEG,scaling,10,sub-21,0.621319997634521
+PKU-EEG,scaling,10,sub-22,0.6539923741183069
+PKU-EEG,scaling,10,sub-23,0.6054051576103268
+PKU-EEG,scaling,10,sub-24,0.5946125707323204
+PKU-EEG,scaling,10,sub-25,0.581290458049679
+PKU-EEG,scaling,20,sub-01,0.561963439150023
+PKU-EEG,scaling,20,sub-02,0.6655115399746634
+PKU-EEG,scaling,20,sub-03,0.5907280340424805
+PKU-EEG,scaling,20,sub-04,0.5559333066304049
+PKU-EEG,scaling,20,sub-05,0.5793775697693253
+PKU-EEG,scaling,20,sub-06,0.6845787361781959
+PKU-EEG,scaling,20,sub-07,0.5540337121046912
+PKU-EEG,scaling,20,sub-08,0.6435533533050012
+PKU-EEG,scaling,20,sub-09,0.6782817673000718
+PKU-EEG,scaling,20,sub-10,0.6731263392430826
+PKU-EEG,scaling,20,sub-11,0.6692531406740369
+PKU-EEG,scaling,20,sub-12,0.6494289918409324
+PKU-EEG,scaling,20,sub-13,0.6160467201075724
+PKU-EEG,scaling,20,sub-14,0.6312296690559087
+PKU-EEG,scaling,20,sub-15,0.6048900258660972
+PKU-EEG,scaling,20,sub-16,0.6133945400076917
+PKU-EEG,scaling,20,sub-17,0.5429243169339656
+PKU-EEG,scaling,20,sub-18,0.6161248925695082
+PKU-EEG,scaling,20,sub-19,0.6908929543558313
+PKU-EEG,scaling,20,sub-20,0.5566845161866074
+PKU-EEG,scaling,20,sub-21,0.6345960426323073
+PKU-EEG,scaling,20,sub-22,0.6982139801561826
+PKU-EEG,scaling,20,sub-23,0.6279781886692939
+PKU-EEG,scaling,20,sub-24,0.6092183966831431
+PKU-EEG,scaling,20,sub-25,0.618000906896477
+PKU-EEG,scaling,50,sub-01,0.5733819988740128
+PKU-EEG,scaling,50,sub-02,0.6616774226822613
+PKU-EEG,scaling,50,sub-03,0.6533374572622381
+PKU-EEG,scaling,50,sub-04,0.5922124407951053
+PKU-EEG,scaling,50,sub-05,0.5924104312516308
+PKU-EEG,scaling,50,sub-06,0.708238216778208
+PKU-EEG,scaling,50,sub-07,0.57735814339168
+PKU-EEG,scaling,50,sub-08,0.6381220218392127
+PKU-EEG,scaling,50,sub-09,0.6784537037037037
+PKU-EEG,scaling,50,sub-10,0.6904937880225863
+PKU-EEG,scaling,50,sub-11,0.6762644165378027
+PKU-EEG,scaling,50,sub-12,0.6431240904664669
+PKU-EEG,scaling,50,sub-13,0.6285334962509093
+PKU-EEG,scaling,50,sub-14,0.6696617009545354
+PKU-EEG,scaling,50,sub-15,0.6167937261871224
+PKU-EEG,scaling,50,sub-16,0.6296204271779817
+PKU-EEG,scaling,50,sub-17,0.5471636908353001
+PKU-EEG,scaling,50,sub-18,0.6896117480913737
+PKU-EEG,scaling,50,sub-19,0.7165699208575139
+PKU-EEG,scaling,50,sub-20,0.5905409952481977
+PKU-EEG,scaling,50,sub-21,0.6492938645253818
+PKU-EEG,scaling,50,sub-22,0.7279055419642657
+PKU-EEG,scaling,50,sub-23,0.6307862892761067
+PKU-EEG,scaling,50,sub-24,0.6548298407764189
+PKU-EEG,scaling,50,sub-25,0.6246770509124292
+PKU-EEG,scaling,80,sub-01,0.5537378311969487
+PKU-EEG,scaling,80,sub-02,0.6517753230842502
+PKU-EEG,scaling,80,sub-03,0.6507310613596669
+PKU-EEG,scaling,80,sub-04,0.5692885103591867
+PKU-EEG,scaling,80,sub-05,0.6099769395902916
+PKU-EEG,scaling,80,sub-06,0.7132747779015067
+PKU-EEG,scaling,80,sub-07,0.5516652855689521
+PKU-EEG,scaling,80,sub-08,0.637791960303996
+PKU-EEG,scaling,80,sub-09,0.6795978212610275
+PKU-EEG,scaling,80,sub-10,0.704291880163946
+PKU-EEG,scaling,80,sub-11,0.6761127322369233
+PKU-EEG,scaling,80,sub-12,0.6335900830748622
+PKU-EEG,scaling,80,sub-13,0.6242793010866482
+PKU-EEG,scaling,80,sub-14,0.6563960062714449
+PKU-EEG,scaling,80,sub-15,0.5937754314562662
+PKU-EEG,scaling,80,sub-16,0.634685835934945
+PKU-EEG,scaling,80,sub-17,0.5193281527426294
+PKU-EEG,scaling,80,sub-18,0.6805603466901806
+PKU-EEG,scaling,80,sub-19,0.7220424169972474
+PKU-EEG,scaling,80,sub-20,0.5738190945837666
+PKU-EEG,scaling,80,sub-21,0.6617761205864858
+PKU-EEG,scaling,80,sub-22,0.7148174623378615
+PKU-EEG,scaling,80,sub-23,0.6268322190597242
+PKU-EEG,scaling,80,sub-24,0.6449270703022835
+PKU-EEG,scaling,80,sub-25,0.6259060973064978
+PKU-EEG,scaling,100,sub-01,0.605603809448938
+PKU-EEG,scaling,100,sub-02,0.6678590791526485
+PKU-EEG,scaling,100,sub-03,0.6467192340389808
+PKU-EEG,scaling,100,sub-04,0.5888401504689108
+PKU-EEG,scaling,100,sub-05,0.6103305715351469
+PKU-EEG,scaling,100,sub-06,0.7019526703176762
+PKU-EEG,scaling,100,sub-07,0.561211573841248
+PKU-EEG,scaling,100,sub-08,0.620140738049012
+PKU-EEG,scaling,100,sub-09,0.6745958501532762
+PKU-EEG,scaling,100,sub-10,0.699120769637881
+PKU-EEG,scaling,100,sub-11,0.6663300779206067
+PKU-EEG,scaling,100,sub-12,0.6303381017891727
+PKU-EEG,scaling,100,sub-13,0.6183020524611296
+PKU-EEG,scaling,100,sub-14,0.6752403287916109
+PKU-EEG,scaling,100,sub-15,0.5828940157330579
+PKU-EEG,scaling,100,sub-16,0.6373075014717318
+PKU-EEG,scaling,100,sub-17,0.5298211147979028
+PKU-EEG,scaling,100,sub-18,0.6657502702209958
+PKU-EEG,scaling,100,sub-19,0.7266832948285592
+PKU-EEG,scaling,100,sub-20,0.5878201184731615
+PKU-EEG,scaling,100,sub-21,0.6617036284863274
+PKU-EEG,scaling,100,sub-22,0.7129552334944751
+PKU-EEG,scaling,100,sub-23,0.6256809247713451
+PKU-EEG,scaling,100,sub-24,0.6490327708323644
+PKU-EEG,scaling,100,sub-25,0.6334804657736597
+SparrKULee,scaling,5,sub-001,0.46220282739733376
+SparrKULee,scaling,5,sub-002,0.42492202677765867
+SparrKULee,scaling,5,sub-003,0.4716307946123459
+SparrKULee,scaling,5,sub-005,0.49828593681718486
+SparrKULee,scaling,5,sub-006,0.3893329028679231
+SparrKULee,scaling,5,sub-007,0.5069385230798373
+SparrKULee,scaling,5,sub-008,0.39839141733641653
+SparrKULee,scaling,5,sub-009,0.442072952947546
+SparrKULee,scaling,5,sub-010,0.505002702851066
+SparrKULee,scaling,5,sub-011,0.3904239974832021
+SparrKULee,scaling,5,sub-012,0.4815760496832288
+SparrKULee,scaling,5,sub-013,0.5047954562554271
+SparrKULee,scaling,5,sub-014,0.43473644220120355
+SparrKULee,scaling,5,sub-015,0.35057089673475655
+SparrKULee,scaling,5,sub-016,0.49430227378926067
+SparrKULee,scaling,5,sub-018,0.49542837175511867
+SparrKULee,scaling,5,sub-019,0.39262920674359314
+SparrKULee,scaling,5,sub-020,0.5197135556598197
+SparrKULee,scaling,5,sub-021,0.37216659383112005
+SparrKULee,scaling,5,sub-022,0.48850572295971384
+SparrKULee,scaling,5,sub-023,0.5034063088572996
+SparrKULee,scaling,5,sub-024,0.4160985418353376
+SparrKULee,scaling,5,sub-026,0.43920337836045487
+SparrKULee,scaling,10,sub-001,0.462227063269573
+SparrKULee,scaling,10,sub-002,0.4616462668152126
+SparrKULee,scaling,10,sub-003,0.611568921361085
+SparrKULee,scaling,10,sub-005,0.45583631815171927
+SparrKULee,scaling,10,sub-006,0.5256576339053443
+SparrKULee,scaling,10,sub-007,0.5087782395578055
+SparrKULee,scaling,10,sub-008,0.5353390471486248
+SparrKULee,scaling,10,sub-009,0.5269131590936407
+SparrKULee,scaling,10,sub-010,0.47154180668838386
+SparrKULee,scaling,10,sub-011,0.43038494275050687
+SparrKULee,scaling,10,sub-012,0.5103021522472292
+SparrKULee,scaling,10,sub-013,0.5022921623999284
+SparrKULee,scaling,10,sub-014,0.46041980018984074
+SparrKULee,scaling,10,sub-015,0.5203638923591649
+SparrKULee,scaling,10,sub-016,0.48452196071704834
+SparrKULee,scaling,10,sub-018,0.3038726654743763
+SparrKULee,scaling,10,sub-019,0.49816064863067816
+SparrKULee,scaling,10,sub-020,0.5103734796622745
+SparrKULee,scaling,10,sub-021,0.47668620408192164
+SparrKULee,scaling,10,sub-022,0.511757081764457
+SparrKULee,scaling,10,sub-023,0.4853187734121269
+SparrKULee,scaling,10,sub-024,0.4664610538115148
+SparrKULee,scaling,10,sub-026,0.5172042806525293
+SparrKULee,scaling,20,sub-001,0.4948544171792916
+SparrKULee,scaling,20,sub-002,0.41775125591339457
+SparrKULee,scaling,20,sub-003,0.6797073100926084
+SparrKULee,scaling,20,sub-005,0.45388469192098146
+SparrKULee,scaling,20,sub-006,0.47960565443492276
+SparrKULee,scaling,20,sub-007,0.4886320049476359
+SparrKULee,scaling,20,sub-008,0.5177445462535879
+SparrKULee,scaling,20,sub-009,0.5932915277428266
+SparrKULee,scaling,20,sub-010,0.504931764321782
+SparrKULee,scaling,20,sub-011,0.5134445946757702
+SparrKULee,scaling,20,sub-012,0.49949187508665427
+SparrKULee,scaling,20,sub-013,0.541074686185084
+SparrKULee,scaling,20,sub-014,0.5142994566139973
+SparrKULee,scaling,20,sub-015,0.4622649754225449
+SparrKULee,scaling,20,sub-016,0.4464685879206012
+SparrKULee,scaling,20,sub-018,0.36246898935201666
+SparrKULee,scaling,20,sub-019,0.47999687264091995
+SparrKULee,scaling,20,sub-020,0.5110628081081927
+SparrKULee,scaling,20,sub-021,0.4240091335243935
+SparrKULee,scaling,20,sub-022,0.5096422264371037
+SparrKULee,scaling,20,sub-023,0.5332672313592195
+SparrKULee,scaling,20,sub-024,0.4633855704840804
+SparrKULee,scaling,20,sub-026,0.43047436431135544
+SparrKULee,scaling,50,sub-001,0.530338933658372
+SparrKULee,scaling,50,sub-002,0.5214568719646175
+SparrKULee,scaling,50,sub-003,0.7193873579042833
+SparrKULee,scaling,50,sub-005,0.6019238748135318
+SparrKULee,scaling,50,sub-006,0.6504749629291474
+SparrKULee,scaling,50,sub-007,0.4999976933644387
+SparrKULee,scaling,50,sub-008,0.6278261628858721
+SparrKULee,scaling,50,sub-009,0.7011257111951099
+SparrKULee,scaling,50,sub-010,0.4802784770315553
+SparrKULee,scaling,50,sub-011,0.5027961639652241
+SparrKULee,scaling,50,sub-012,0.48528493991336386
+SparrKULee,scaling,50,sub-013,0.5564314967711408
+SparrKULee,scaling,50,sub-014,0.5125159095991876
+SparrKULee,scaling,50,sub-015,0.3854743328511236
+SparrKULee,scaling,50,sub-016,0.5813286331784371
+SparrKULee,scaling,50,sub-018,0.39129817920516585
+SparrKULee,scaling,50,sub-019,0.5590856450365791
+SparrKULee,scaling,50,sub-020,0.49315523027954
+SparrKULee,scaling,50,sub-021,0.35457741065869564
+SparrKULee,scaling,50,sub-022,0.5854634748930354
+SparrKULee,scaling,50,sub-023,0.5586712765323598
+SparrKULee,scaling,50,sub-024,0.45107202435325344
+SparrKULee,scaling,50,sub-026,0.4942939695252073
+SparrKULee,scaling,80,sub-001,0.6064141585765341
+SparrKULee,scaling,80,sub-002,0.6111331308668712
+SparrKULee,scaling,80,sub-003,0.7083732002016736
+SparrKULee,scaling,80,sub-005,0.6507999575478909
+SparrKULee,scaling,80,sub-006,0.6205948495453923
+SparrKULee,scaling,80,sub-007,0.5321758438193924
+SparrKULee,scaling,80,sub-008,0.6817930116569593
+SparrKULee,scaling,80,sub-009,0.7184756153823133
+SparrKULee,scaling,80,sub-010,0.5001684756772438
+SparrKULee,scaling,80,sub-011,0.5427084785549939
+SparrKULee,scaling,80,sub-012,0.515742796333566
+SparrKULee,scaling,80,sub-013,0.588633731478689
+SparrKULee,scaling,80,sub-014,0.5700860109561036
+SparrKULee,scaling,80,sub-015,0.5271138349374783
+SparrKULee,scaling,80,sub-016,0.6068596104495662
+SparrKULee,scaling,80,sub-018,0.34075082449957317
+SparrKULee,scaling,80,sub-019,0.560227841222948
+SparrKULee,scaling,80,sub-020,0.6093657443865448
+SparrKULee,scaling,80,sub-021,0.4600855004561568
+SparrKULee,scaling,80,sub-022,0.589929626839589
+SparrKULee,scaling,80,sub-023,0.6138234901835791
+SparrKULee,scaling,80,sub-024,0.5343516422726817
+SparrKULee,scaling,80,sub-026,0.4742927300471961
+SparrKULee,scaling,100,sub-001,0.5786545677417316
+SparrKULee,scaling,100,sub-002,0.5583309680158413
+SparrKULee,scaling,100,sub-003,0.7209062381882483
+SparrKULee,scaling,100,sub-005,0.6655392903553274
+SparrKULee,scaling,100,sub-006,0.6491323439986738
+SparrKULee,scaling,100,sub-007,0.5592134331371467
+SparrKULee,scaling,100,sub-008,0.6805664434767964
+SparrKULee,scaling,100,sub-009,0.7433335516071276
+SparrKULee,scaling,100,sub-010,0.5166202433144672
+SparrKULee,scaling,100,sub-011,0.5062314340537954
+SparrKULee,scaling,100,sub-012,0.5457216852000372
+SparrKULee,scaling,100,sub-013,0.5968623888097828
+SparrKULee,scaling,100,sub-014,0.5852115241074082
+SparrKULee,scaling,100,sub-015,0.5249782139906753
+SparrKULee,scaling,100,sub-016,0.6034620211265228
+SparrKULee,scaling,100,sub-018,0.48867920860816527
+SparrKULee,scaling,100,sub-019,0.5627668585348672
+SparrKULee,scaling,100,sub-020,0.6457716324304641
+SparrKULee,scaling,100,sub-021,0.5198604457218243
+SparrKULee,scaling,100,sub-022,0.597516072898001
+SparrKULee,scaling,100,sub-023,0.6021883906217169
+SparrKULee,scaling,100,sub-024,0.5079552777184202
+SparrKULee,scaling,100,sub-026,0.5075927544607837
+SMN4Lang,scaling,5,sub-01,0.4987378231731817
+SMN4Lang,scaling,5,sub-02,0.539947769011103
+SMN4Lang,scaling,5,sub-03,0.5852297089733471
+SMN4Lang,scaling,5,sub-04,0.4992386206226519
+SMN4Lang,scaling,5,sub-05,0.5434046439291276
+SMN4Lang,scaling,5,sub-06,0.5365081411869458
+SMN4Lang,scaling,5,sub-07,0.4949566305936579
+SMN4Lang,scaling,5,sub-08,0.5857099912797737
+SMN4Lang,scaling,5,sub-09,0.5833249894568094
+SMN4Lang,scaling,5,sub-10,0.5672776994017809
+SMN4Lang,scaling,5,sub-11,0.6429867202420038
+SMN4Lang,scaling,5,sub-12,0.5518996993335417
+SMN4Lang,scaling,10,sub-01,0.5556717586024823
+SMN4Lang,scaling,10,sub-02,0.563605085463009
+SMN4Lang,scaling,10,sub-03,0.605585703023271
+SMN4Lang,scaling,10,sub-04,0.5619081371343588
+SMN4Lang,scaling,10,sub-05,0.6407681576645663
+SMN4Lang,scaling,10,sub-06,0.574296308920754
+SMN4Lang,scaling,10,sub-07,0.5737634071328941
+SMN4Lang,scaling,10,sub-08,0.626422695337972
+SMN4Lang,scaling,10,sub-09,0.6417356221082328
+SMN4Lang,scaling,10,sub-10,0.5796038315170715
+SMN4Lang,scaling,10,sub-11,0.7118241526905977
+SMN4Lang,scaling,10,sub-12,0.5911391266456967
+SMN4Lang,scaling,20,sub-01,0.5977409482836052
+SMN4Lang,scaling,20,sub-02,0.6157436924544797
+SMN4Lang,scaling,20,sub-03,0.6338298275387311
+SMN4Lang,scaling,20,sub-04,0.5656517577550324
+SMN4Lang,scaling,20,sub-05,0.6819113599058031
+SMN4Lang,scaling,20,sub-06,0.6094782975305298
+SMN4Lang,scaling,20,sub-07,0.5830999309506661
+SMN4Lang,scaling,20,sub-08,0.659280359872294
+SMN4Lang,scaling,20,sub-09,0.685301158902525
+SMN4Lang,scaling,20,sub-10,0.642582493713288
+SMN4Lang,scaling,20,sub-11,0.7264683704747026
+SMN4Lang,scaling,20,sub-12,0.6188152922262096
+SMN4Lang,scaling,50,sub-01,0.6463575602881626
+SMN4Lang,scaling,50,sub-02,0.6599961859675499
+SMN4Lang,scaling,50,sub-03,0.6898015347570405
+SMN4Lang,scaling,50,sub-04,0.5772154655338393
+SMN4Lang,scaling,50,sub-05,0.7219196599694446
+SMN4Lang,scaling,50,sub-06,0.6765342649831408
+SMN4Lang,scaling,50,sub-07,0.6249482876578496
+SMN4Lang,scaling,50,sub-08,0.6936538428980685
+SMN4Lang,scaling,50,sub-09,0.7168920593032633
+SMN4Lang,scaling,50,sub-10,0.6732619840207692
+SMN4Lang,scaling,50,sub-11,0.7625295727179756
+SMN4Lang,scaling,50,sub-12,0.6578364951654178
+SMN4Lang,scaling,80,sub-01,0.6449581459527136
+SMN4Lang,scaling,80,sub-02,0.6927488000918327
+SMN4Lang,scaling,80,sub-03,0.6845525689406625
+SMN4Lang,scaling,80,sub-04,0.5781434229993816
+SMN4Lang,scaling,80,sub-05,0.7423395149181888
+SMN4Lang,scaling,80,sub-06,0.6608766175059054
+SMN4Lang,scaling,80,sub-07,0.6564749497546445
+SMN4Lang,scaling,80,sub-08,0.7152981688587545
+SMN4Lang,scaling,80,sub-09,0.7570289039226167
+SMN4Lang,scaling,80,sub-10,0.7001788076933674
+SMN4Lang,scaling,80,sub-11,0.774423059588006
+SMN4Lang,scaling,80,sub-12,0.6386331295464593
+SMN4Lang,scaling,100,sub-01,0.6784208495401254
+SMN4Lang,scaling,100,sub-02,0.6947031026026675
+SMN4Lang,scaling,100,sub-03,0.702274974035912
+SMN4Lang,scaling,100,sub-04,0.5917062420129332
+SMN4Lang,scaling,100,sub-05,0.7552085068246013
+SMN4Lang,scaling,100,sub-06,0.6668057572168328
+SMN4Lang,scaling,100,sub-07,0.635695197667169
+SMN4Lang,scaling,100,sub-08,0.7239030027726577
+SMN4Lang,scaling,100,sub-09,0.7699750624102799
+SMN4Lang,scaling,100,sub-10,0.7161155517731634
+SMN4Lang,scaling,100,sub-11,0.7707565285354193
+SMN4Lang,scaling,100,sub-12,0.6733938023038557
+LibriBrain,scaling,5,split_44,0.7676496505737305
+LibriBrain,scaling,5,split_45,0.7633534669876099
+LibriBrain,scaling,5,split_43,0.7659419178962708
+LibriBrain,scaling,5,split_46,0.7865586876869202
+LibriBrain,scaling,5,split_42,0.7665297389030457
+LibriBrain,scaling,10,split_44,0.7880678772926331
+LibriBrain,scaling,10,split_45,0.790015697479248
+LibriBrain,scaling,10,split_43,0.7886757850646973
+LibriBrain,scaling,10,split_46,0.8093892335891724
+LibriBrain,scaling,10,split_42,0.7955942153930664
+LibriBrain,scaling,20,split_44,0.809132993221283
+LibriBrain,scaling,20,split_45,0.8039259910583496
+LibriBrain,scaling,20,split_43,0.8090887069702148
+LibriBrain,scaling,20,split_46,0.8247981667518616
+LibriBrain,scaling,20,split_42,0.8123652935028076
+LibriBrain,scaling,50,split_44,0.8314777612686157
+LibriBrain,scaling,50,split_45,0.8230574131011963
+LibriBrain,scaling,50,split_43,0.8243389129638672
+LibriBrain,scaling,50,split_46,0.842534065246582
+LibriBrain,scaling,50,split_42,0.8293260335922241
+LibriBrain,scaling,80,split_44,0.8350311517715454
+LibriBrain,scaling,80,split_45,0.8343753814697266
+LibriBrain,scaling,80,split_43,0.829917311668396
+LibriBrain,scaling,80,split_46,0.853590190410614
+LibriBrain,scaling,80,split_42,0.8437314033508301
+LibriBrain,scaling,100,split_44,0.8435680866241455
+LibriBrain,scaling,100,split_45,0.8426762223243713
+LibriBrain,scaling,100,split_43,0.8401064872741699
+LibriBrain,scaling,100,split_46,0.8542256355285645
+LibriBrain,scaling,100,split_42,0.8517208695411682
+PKU-EEG,joint_ablation,no_spatial_multiscale,sub-01,0.5548908418306265
+PKU-EEG,joint_ablation,no_spatial_multiscale,sub-02,0.6317664145311905
+PKU-EEG,joint_ablation,no_spatial_multiscale,sub-03,0.5991084676612755
+PKU-EEG,joint_ablation,no_spatial_multiscale,sub-04,0.528987726553386
+PKU-EEG,joint_ablation,no_spatial_multiscale,sub-05,0.5973947808551374
+PKU-EEG,joint_ablation,no_spatial_multiscale,sub-06,0.6530028488634206
+PKU-EEG,joint_ablation,no_spatial_multiscale,sub-07,0.5550778089754189
+PKU-EEG,joint_ablation,no_spatial_multiscale,sub-08,0.639116343929176
+PKU-EEG,joint_ablation,no_spatial_multiscale,sub-09,0.6675040969427009
+PKU-EEG,joint_ablation,no_spatial_multiscale,sub-10,0.6680701180430366
+PKU-EEG,joint_ablation,no_spatial_multiscale,sub-11,0.6440690647449383
+PKU-EEG,joint_ablation,no_spatial_multiscale,sub-12,0.6347734079375952
+PKU-EEG,joint_ablation,no_spatial_multiscale,sub-13,0.5726086452822117
+PKU-EEG,joint_ablation,no_spatial_multiscale,sub-14,0.6067895439752047
+PKU-EEG,joint_ablation,no_spatial_multiscale,sub-15,0.6161062811182533
+PKU-EEG,joint_ablation,no_spatial_multiscale,sub-16,0.6083938821620714
+PKU-EEG,joint_ablation,no_spatial_multiscale,sub-17,0.5428941670279215
+PKU-EEG,joint_ablation,no_spatial_multiscale,sub-18,0.6476030052008684
+PKU-EEG,joint_ablation,no_spatial_multiscale,sub-19,0.7053835313039317
+PKU-EEG,joint_ablation,no_spatial_multiscale,sub-20,0.5495739468727955
+PKU-EEG,joint_ablation,no_spatial_multiscale,sub-21,0.625278393883876
+PKU-EEG,joint_ablation,no_spatial_multiscale,sub-22,0.6840214898465633
+PKU-EEG,joint_ablation,no_spatial_multiscale,sub-23,0.6241278105758448
+PKU-EEG,joint_ablation,no_spatial_multiscale,sub-24,0.5887959598370911
+PKU-EEG,joint_ablation,no_spatial_multiscale,sub-25,0.5902919621899115
+PKU-EEG,joint_ablation,no_spatial_brainmagick,sub-01,0.5408324511529105
+PKU-EEG,joint_ablation,no_spatial_brainmagick,sub-02,0.613467977776581
+PKU-EEG,joint_ablation,no_spatial_brainmagick,sub-03,0.6010306969417788
+PKU-EEG,joint_ablation,no_spatial_brainmagick,sub-04,0.55233894432796
+PKU-EEG,joint_ablation,no_spatial_brainmagick,sub-05,0.6065625954556547
+PKU-EEG,joint_ablation,no_spatial_brainmagick,sub-06,0.6811137352271911
+PKU-EEG,joint_ablation,no_spatial_brainmagick,sub-07,0.5413470638334558
+PKU-EEG,joint_ablation,no_spatial_brainmagick,sub-08,0.6339689583018722
+PKU-EEG,joint_ablation,no_spatial_brainmagick,sub-09,0.6552288942601687
+PKU-EEG,joint_ablation,no_spatial_brainmagick,sub-10,0.6416802474013225
+PKU-EEG,joint_ablation,no_spatial_brainmagick,sub-11,0.6484165686668419
+PKU-EEG,joint_ablation,no_spatial_brainmagick,sub-12,0.6040475045748823
+PKU-EEG,joint_ablation,no_spatial_brainmagick,sub-13,0.6035528645736037
+PKU-EEG,joint_ablation,no_spatial_brainmagick,sub-14,0.6202984957940386
+PKU-EEG,joint_ablation,no_spatial_brainmagick,sub-15,0.5983153441196754
+PKU-EEG,joint_ablation,no_spatial_brainmagick,sub-16,0.601685139629921
+PKU-EEG,joint_ablation,no_spatial_brainmagick,sub-17,0.5473715940891315
+PKU-EEG,joint_ablation,no_spatial_brainmagick,sub-18,0.6538350661644509
+PKU-EEG,joint_ablation,no_spatial_brainmagick,sub-19,0.7050762931348491
+PKU-EEG,joint_ablation,no_spatial_brainmagick,sub-20,0.5322613798785849
+PKU-EEG,joint_ablation,no_spatial_brainmagick,sub-21,0.6299216908767029
+PKU-EEG,joint_ablation,no_spatial_brainmagick,sub-22,0.6825149341979031
+PKU-EEG,joint_ablation,no_spatial_brainmagick,sub-23,0.6036736185695898
+PKU-EEG,joint_ablation,no_spatial_brainmagick,sub-24,0.6182523036385668
+PKU-EEG,joint_ablation,no_spatial_brainmagick,sub-25,0.5680243707789743
+PKU-EEG,joint_ablation,no_multiscale_brainmagick,sub-01,0.46297266808906307
+PKU-EEG,joint_ablation,no_multiscale_brainmagick,sub-02,0.514723876934176
+PKU-EEG,joint_ablation,no_multiscale_brainmagick,sub-03,0.5215546454012914
+PKU-EEG,joint_ablation,no_multiscale_brainmagick,sub-04,0.49147100156011836
+PKU-EEG,joint_ablation,no_multiscale_brainmagick,sub-05,0.4888710930954987
+PKU-EEG,joint_ablation,no_multiscale_brainmagick,sub-06,0.5377458194507113
+PKU-EEG,joint_ablation,no_multiscale_brainmagick,sub-07,0.45112909607919516
+PKU-EEG,joint_ablation,no_multiscale_brainmagick,sub-08,0.504086838215039
+PKU-EEG,joint_ablation,no_multiscale_brainmagick,sub-09,0.5340189183791942
+PKU-EEG,joint_ablation,no_multiscale_brainmagick,sub-10,0.5423815465231643
+PKU-EEG,joint_ablation,no_multiscale_brainmagick,sub-11,0.5167619741793268
+PKU-EEG,joint_ablation,no_multiscale_brainmagick,sub-12,0.5432200456717737
+PKU-EEG,joint_ablation,no_multiscale_brainmagick,sub-13,0.5111223227863805
+PKU-EEG,joint_ablation,no_multiscale_brainmagick,sub-14,0.5051803117342287
+PKU-EEG,joint_ablation,no_multiscale_brainmagick,sub-15,0.5061999296634997
+PKU-EEG,joint_ablation,no_multiscale_brainmagick,sub-16,0.4915931911899484
+PKU-EEG,joint_ablation,no_multiscale_brainmagick,sub-17,0.44085797119846315
+PKU-EEG,joint_ablation,no_multiscale_brainmagick,sub-18,0.4650151441801411
+PKU-EEG,joint_ablation,no_multiscale_brainmagick,sub-19,0.4803654313738479
+PKU-EEG,joint_ablation,no_multiscale_brainmagick,sub-20,0.4756244379588677
+PKU-EEG,joint_ablation,no_multiscale_brainmagick,sub-21,0.5460376201783109
+PKU-EEG,joint_ablation,no_multiscale_brainmagick,sub-22,0.5569915400336061
+PKU-EEG,joint_ablation,no_multiscale_brainmagick,sub-23,0.4938395425877766
+PKU-EEG,joint_ablation,no_multiscale_brainmagick,sub-24,0.4922776367015752
+PKU-EEG,joint_ablation,no_multiscale_brainmagick,sub-25,0.49006393585156804
+PKU-EEG,joint_ablation,no_spatial_multiscale_brainmagick,sub-01,0.4578787283948879
+PKU-EEG,joint_ablation,no_spatial_multiscale_brainmagick,sub-02,0.5224647997867423
+PKU-EEG,joint_ablation,no_spatial_multiscale_brainmagick,sub-03,0.4884772090945443
+PKU-EEG,joint_ablation,no_spatial_multiscale_brainmagick,sub-04,0.351752994359807
+PKU-EEG,joint_ablation,no_spatial_multiscale_brainmagick,sub-05,0.49501143548442383
+PKU-EEG,joint_ablation,no_spatial_multiscale_brainmagick,sub-06,0.47987558298851096
+PKU-EEG,joint_ablation,no_spatial_multiscale_brainmagick,sub-07,0.47963358461433536
+PKU-EEG,joint_ablation,no_spatial_multiscale_brainmagick,sub-08,0.5144658898031154
+PKU-EEG,joint_ablation,no_spatial_multiscale_brainmagick,sub-09,0.4810493545271184
+PKU-EEG,joint_ablation,no_spatial_multiscale_brainmagick,sub-10,0.5377547503758394
+PKU-EEG,joint_ablation,no_spatial_multiscale_brainmagick,sub-11,0.4820173907905687
+PKU-EEG,joint_ablation,no_spatial_multiscale_brainmagick,sub-12,0.4991493685320322
+PKU-EEG,joint_ablation,no_spatial_multiscale_brainmagick,sub-13,0.4704870211503662
+PKU-EEG,joint_ablation,no_spatial_multiscale_brainmagick,sub-14,0.4959599002904932
+PKU-EEG,joint_ablation,no_spatial_multiscale_brainmagick,sub-15,0.41552610470028084
+PKU-EEG,joint_ablation,no_spatial_multiscale_brainmagick,sub-16,0.515101902055864
+PKU-EEG,joint_ablation,no_spatial_multiscale_brainmagick,sub-17,0.4619416731272135
+PKU-EEG,joint_ablation,no_spatial_multiscale_brainmagick,sub-18,0.4954234118975511
+PKU-EEG,joint_ablation,no_spatial_multiscale_brainmagick,sub-19,0.5361471752473603
+PKU-EEG,joint_ablation,no_spatial_multiscale_brainmagick,sub-20,0.48905152819169473
+PKU-EEG,joint_ablation,no_spatial_multiscale_brainmagick,sub-21,0.5338189274198322
+PKU-EEG,joint_ablation,no_spatial_multiscale_brainmagick,sub-22,0.5301675181104333
+PKU-EEG,joint_ablation,no_spatial_multiscale_brainmagick,sub-23,0.48947771874089074
+PKU-EEG,joint_ablation,no_spatial_multiscale_brainmagick,sub-24,0.45881675233511876
+PKU-EEG,joint_ablation,no_spatial_multiscale_brainmagick,sub-25,0.4603182943987908
+SparrKULee,joint_ablation,no_spatial_multiscale,sub-001,0.5026558163020302
+SparrKULee,joint_ablation,no_spatial_multiscale,sub-002,0.5565309708570138
+SparrKULee,joint_ablation,no_spatial_multiscale,sub-003,0.7107722313502401
+SparrKULee,joint_ablation,no_spatial_multiscale,sub-005,0.6102039696764847
+SparrKULee,joint_ablation,no_spatial_multiscale,sub-006,0.6184702468526329
+SparrKULee,joint_ablation,no_spatial_multiscale,sub-007,0.5558080265694966
+SparrKULee,joint_ablation,no_spatial_multiscale,sub-008,0.6469162858932695
+SparrKULee,joint_ablation,no_spatial_multiscale,sub-009,0.6737580761898101
+SparrKULee,joint_ablation,no_spatial_multiscale,sub-010,0.5433110414920739
+SparrKULee,joint_ablation,no_spatial_multiscale,sub-011,0.497072613005794
+SparrKULee,joint_ablation,no_spatial_multiscale,sub-012,0.4531374634173424
+SparrKULee,joint_ablation,no_spatial_multiscale,sub-013,0.5998592383633138
+SparrKULee,joint_ablation,no_spatial_multiscale,sub-014,0.557955468723801
+SparrKULee,joint_ablation,no_spatial_multiscale,sub-015,0.2196241323773765
+SparrKULee,joint_ablation,no_spatial_multiscale,sub-016,0.576369041929508
+SparrKULee,joint_ablation,no_spatial_multiscale,sub-018,0.4338918423394761
+SparrKULee,joint_ablation,no_spatial_multiscale,sub-019,0.5684679542069523
+SparrKULee,joint_ablation,no_spatial_multiscale,sub-020,0.6263788560550057
+SparrKULee,joint_ablation,no_spatial_multiscale,sub-021,0.512393071301499
+SparrKULee,joint_ablation,no_spatial_multiscale,sub-022,0.5958279623841394
+SparrKULee,joint_ablation,no_spatial_multiscale,sub-023,0.6037067315613178
+SparrKULee,joint_ablation,no_spatial_multiscale,sub-024,0.48391192536738636
+SparrKULee,joint_ablation,no_spatial_multiscale,sub-026,0.4143658386359457
+SparrKULee,joint_ablation,no_spatial_brainmagick,sub-001,0.36428103679381696
+SparrKULee,joint_ablation,no_spatial_brainmagick,sub-002,0.6073862851218438
+SparrKULee,joint_ablation,no_spatial_brainmagick,sub-003,0.7367629351005929
+SparrKULee,joint_ablation,no_spatial_brainmagick,sub-005,0.6374611291893041
+SparrKULee,joint_ablation,no_spatial_brainmagick,sub-006,0.6439544021318768
+SparrKULee,joint_ablation,no_spatial_brainmagick,sub-007,0.5053044587816274
+SparrKULee,joint_ablation,no_spatial_brainmagick,sub-008,0.6731564886378854
+SparrKULee,joint_ablation,no_spatial_brainmagick,sub-009,0.730366591240767
+SparrKULee,joint_ablation,no_spatial_brainmagick,sub-010,0.5405309492364687
+SparrKULee,joint_ablation,no_spatial_brainmagick,sub-011,0.5092217575863314
+SparrKULee,joint_ablation,no_spatial_brainmagick,sub-012,0.5445162002829699
+SparrKULee,joint_ablation,no_spatial_brainmagick,sub-013,0.6128415802661294
+SparrKULee,joint_ablation,no_spatial_brainmagick,sub-014,0.5824610280163752
+SparrKULee,joint_ablation,no_spatial_brainmagick,sub-015,0.20607611435530993
+SparrKULee,joint_ablation,no_spatial_brainmagick,sub-016,0.5400653550418504
+SparrKULee,joint_ablation,no_spatial_brainmagick,sub-018,0.4113697736424692
+SparrKULee,joint_ablation,no_spatial_brainmagick,sub-019,0.5473818386759952
+SparrKULee,joint_ablation,no_spatial_brainmagick,sub-020,0.6150957637378652
+SparrKULee,joint_ablation,no_spatial_brainmagick,sub-021,0.34351212152565136
+SparrKULee,joint_ablation,no_spatial_brainmagick,sub-022,0.5604025128705878
+SparrKULee,joint_ablation,no_spatial_brainmagick,sub-023,0.5950496404596812
+SparrKULee,joint_ablation,no_spatial_brainmagick,sub-024,0.5375550809040254
+SparrKULee,joint_ablation,no_spatial_brainmagick,sub-026,0.5410271165602383
+SparrKULee,joint_ablation,no_multiscale_brainmagick,sub-001,0.46595275507861966
+SparrKULee,joint_ablation,no_multiscale_brainmagick,sub-002,0.5523222361763636
+SparrKULee,joint_ablation,no_multiscale_brainmagick,sub-003,0.5970757407099683
+SparrKULee,joint_ablation,no_multiscale_brainmagick,sub-005,0.505989993571967
+SparrKULee,joint_ablation,no_multiscale_brainmagick,sub-006,0.562194624375584
+SparrKULee,joint_ablation,no_multiscale_brainmagick,sub-007,0.45172336375806577
+SparrKULee,joint_ablation,no_multiscale_brainmagick,sub-008,0.5827535944440588
+SparrKULee,joint_ablation,no_multiscale_brainmagick,sub-009,0.5759734290982211
+SparrKULee,joint_ablation,no_multiscale_brainmagick,sub-010,0.33494803850141386
+SparrKULee,joint_ablation,no_multiscale_brainmagick,sub-011,0.5069940937649287
+SparrKULee,joint_ablation,no_multiscale_brainmagick,sub-012,0.4999614055979147
+SparrKULee,joint_ablation,no_multiscale_brainmagick,sub-013,0.49096942967248974
+SparrKULee,joint_ablation,no_multiscale_brainmagick,sub-014,0.4796585051963156
+SparrKULee,joint_ablation,no_multiscale_brainmagick,sub-015,0.48878992987802405
+SparrKULee,joint_ablation,no_multiscale_brainmagick,sub-016,0.5237251939547181
+SparrKULee,joint_ablation,no_multiscale_brainmagick,sub-018,0.33637851456622847
+SparrKULee,joint_ablation,no_multiscale_brainmagick,sub-019,0.5344072148654124
+SparrKULee,joint_ablation,no_multiscale_brainmagick,sub-020,0.6333012559321775
+SparrKULee,joint_ablation,no_multiscale_brainmagick,sub-021,0.4651123316561868
+SparrKULee,joint_ablation,no_multiscale_brainmagick,sub-022,0.5361570919262932
+SparrKULee,joint_ablation,no_multiscale_brainmagick,sub-023,0.5568300507547638
+SparrKULee,joint_ablation,no_multiscale_brainmagick,sub-024,0.4740930259896088
+SparrKULee,joint_ablation,no_multiscale_brainmagick,sub-026,0.5192291255301895
+SparrKULee,joint_ablation,no_spatial_multiscale_brainmagick,sub-001,0.39906235010381974
+SparrKULee,joint_ablation,no_spatial_multiscale_brainmagick,sub-002,0.4903648191086827
+SparrKULee,joint_ablation,no_spatial_multiscale_brainmagick,sub-003,0.5766998073337658
+SparrKULee,joint_ablation,no_spatial_multiscale_brainmagick,sub-005,0.5037436509277422
+SparrKULee,joint_ablation,no_spatial_multiscale_brainmagick,sub-006,0.5077580476010057
+SparrKULee,joint_ablation,no_spatial_multiscale_brainmagick,sub-007,0.5263834874205198
+SparrKULee,joint_ablation,no_spatial_multiscale_brainmagick,sub-008,0.5565704352692908
+SparrKULee,joint_ablation,no_spatial_multiscale_brainmagick,sub-009,0.6049702406007778
+SparrKULee,joint_ablation,no_spatial_multiscale_brainmagick,sub-010,0.4209454982566944
+SparrKULee,joint_ablation,no_spatial_multiscale_brainmagick,sub-011,0.5103649853058424
+SparrKULee,joint_ablation,no_spatial_multiscale_brainmagick,sub-012,0.5200673357277832
+SparrKULee,joint_ablation,no_spatial_multiscale_brainmagick,sub-013,0.5169950280127407
+SparrKULee,joint_ablation,no_spatial_multiscale_brainmagick,sub-014,0.47300382870203117
+SparrKULee,joint_ablation,no_spatial_multiscale_brainmagick,sub-015,0.28537712639948876
+SparrKULee,joint_ablation,no_spatial_multiscale_brainmagick,sub-016,0.5181629104769656
+SparrKULee,joint_ablation,no_spatial_multiscale_brainmagick,sub-018,0.23534823333128546
+SparrKULee,joint_ablation,no_spatial_multiscale_brainmagick,sub-019,0.4716330714443634
+SparrKULee,joint_ablation,no_spatial_multiscale_brainmagick,sub-020,0.48574607303877726
+SparrKULee,joint_ablation,no_spatial_multiscale_brainmagick,sub-021,0.46731513511378664
+SparrKULee,joint_ablation,no_spatial_multiscale_brainmagick,sub-022,0.5141424430349213
+SparrKULee,joint_ablation,no_spatial_multiscale_brainmagick,sub-023,0.5260124796845426
+SparrKULee,joint_ablation,no_spatial_multiscale_brainmagick,sub-024,0.5184998560578775
+SparrKULee,joint_ablation,no_spatial_multiscale_brainmagick,sub-026,0.4311596211487154
+SMN4Lang,joint_ablation,no_spatial_multiscale,sub-01,0.6705402785608268
+SMN4Lang,joint_ablation,no_spatial_multiscale,sub-02,0.6327014632099291
+SMN4Lang,joint_ablation,no_spatial_multiscale,sub-03,0.6704092374975545
+SMN4Lang,joint_ablation,no_spatial_multiscale,sub-04,0.5776148545517239
+SMN4Lang,joint_ablation,no_spatial_multiscale,sub-05,0.7374520028424306
+SMN4Lang,joint_ablation,no_spatial_multiscale,sub-06,0.6138534106568456
+SMN4Lang,joint_ablation,no_spatial_multiscale,sub-07,0.6424433448384899
+SMN4Lang,joint_ablation,no_spatial_multiscale,sub-08,0.690122149634125
+SMN4Lang,joint_ablation,no_spatial_multiscale,sub-09,0.7385700448602103
+SMN4Lang,joint_ablation,no_spatial_multiscale,sub-10,0.6507565682789404
+SMN4Lang,joint_ablation,no_spatial_multiscale,sub-11,0.7495120952541859
+SMN4Lang,joint_ablation,no_spatial_multiscale,sub-12,0.6219296113399688
+SMN4Lang,joint_ablation,no_spatial_brainmagick,sub-01,0.6376248615873474
+SMN4Lang,joint_ablation,no_spatial_brainmagick,sub-02,0.6476108866175408
+SMN4Lang,joint_ablation,no_spatial_brainmagick,sub-03,0.6917950980821448
+SMN4Lang,joint_ablation,no_spatial_brainmagick,sub-04,0.5678333461557966
+SMN4Lang,joint_ablation,no_spatial_brainmagick,sub-05,0.734550399506183
+SMN4Lang,joint_ablation,no_spatial_brainmagick,sub-06,0.6337403693192468
+SMN4Lang,joint_ablation,no_spatial_brainmagick,sub-07,0.6460903602871724
+SMN4Lang,joint_ablation,no_spatial_brainmagick,sub-08,0.6982887826540377
+SMN4Lang,joint_ablation,no_spatial_brainmagick,sub-09,0.737051594994532
+SMN4Lang,joint_ablation,no_spatial_brainmagick,sub-10,0.6542290692245101
+SMN4Lang,joint_ablation,no_spatial_brainmagick,sub-11,0.7653601819342908
+SMN4Lang,joint_ablation,no_spatial_brainmagick,sub-12,0.6306298690931704
+SMN4Lang,joint_ablation,no_multiscale_brainmagick,sub-01,0.5929108694626054
+SMN4Lang,joint_ablation,no_multiscale_brainmagick,sub-02,0.6040853915213764
+SMN4Lang,joint_ablation,no_multiscale_brainmagick,sub-03,0.5809138642478829
+SMN4Lang,joint_ablation,no_multiscale_brainmagick,sub-04,0.5869925097680222
+SMN4Lang,joint_ablation,no_multiscale_brainmagick,sub-05,0.6888841364061271
+SMN4Lang,joint_ablation,no_multiscale_brainmagick,sub-06,0.616278045132553
+SMN4Lang,joint_ablation,no_multiscale_brainmagick,sub-07,0.5587854586034865
+SMN4Lang,joint_ablation,no_multiscale_brainmagick,sub-08,0.6246420601271654
+SMN4Lang,joint_ablation,no_multiscale_brainmagick,sub-09,0.6373207633472453
+SMN4Lang,joint_ablation,no_multiscale_brainmagick,sub-10,0.6233297786720831
+SMN4Lang,joint_ablation,no_multiscale_brainmagick,sub-11,0.714869259669322
+SMN4Lang,joint_ablation,no_multiscale_brainmagick,sub-12,0.6188683551524173
+SMN4Lang,joint_ablation,no_spatial_multiscale_brainmagick,sub-01,0.5430644797172328
+SMN4Lang,joint_ablation,no_spatial_multiscale_brainmagick,sub-02,0.5817692459979025
+SMN4Lang,joint_ablation,no_spatial_multiscale_brainmagick,sub-03,0.5736890051537875
+SMN4Lang,joint_ablation,no_spatial_multiscale_brainmagick,sub-04,0.5641882719861308
+SMN4Lang,joint_ablation,no_spatial_multiscale_brainmagick,sub-05,0.6793124265033748
+SMN4Lang,joint_ablation,no_spatial_multiscale_brainmagick,sub-06,0.567170293264309
+SMN4Lang,joint_ablation,no_spatial_multiscale_brainmagick,sub-07,0.5669560285017082
+SMN4Lang,joint_ablation,no_spatial_multiscale_brainmagick,sub-08,0.6018234200442615
+SMN4Lang,joint_ablation,no_spatial_multiscale_brainmagick,sub-09,0.6451391966497448
+SMN4Lang,joint_ablation,no_spatial_multiscale_brainmagick,sub-10,0.5387394986097754
+SMN4Lang,joint_ablation,no_spatial_multiscale_brainmagick,sub-11,0.6825258765503022
+SMN4Lang,joint_ablation,no_spatial_multiscale_brainmagick,sub-12,0.5980250872524023
+LibriBrain,joint_ablation,no_multiscale_brainmagick,split_42,0.7493404250622062
+LibriBrain,joint_ablation,no_multiscale_brainmagick,split_43,0.7344455805641945
+LibriBrain,joint_ablation,no_multiscale_brainmagick,split_44,0.7421811741918602
+LibriBrain,joint_ablation,no_multiscale_brainmagick,split_45,0.7386238518537129
+LibriBrain,joint_ablation,no_multiscale_brainmagick,split_46,0.7671912315459894

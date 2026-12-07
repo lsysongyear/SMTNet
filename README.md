@@ -22,6 +22,19 @@ has `configs/scaling/config.yaml`, `train_scaling.py`,
 `paper_results.csv` and `scaling_results.csv` record the aggregate
 values reported in the paper for comparison with generated results.
 
+## Supplementary experiments
+
+- [Joint ablations](supplementary/joint_ablation/): training code and test
+  results for 13 combinations of dataset and ablation.
+  The spatial ablation uses one shared projection across subjects.
+- [Significance tests](supplementary/statistics/): paired one-sided t-tests
+  on test Macro_Acc for the original and joint ablations and the
+  training-duration comparisons, with Holm-adjusted p-values.
+- [Macro-F1](supplementary/macro_f1/) reports the unweighted mean of the
+  speech and silence F1 scores for each evaluation unit, then averages
+  across subjects or LibriBrain splits. It includes the paper models,
+  training-duration experiments, and joint ablations.
+
 ## Environment and data
 
 Use Python 3.10 with PyTorch, PyTorch Lightning, MNE, NumPy, SciPy, PyYAML,
