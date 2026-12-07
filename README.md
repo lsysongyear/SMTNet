@@ -63,6 +63,29 @@ The preprocessing scripts accept data and output paths as arguments or
 configuration variables. The corresponding configurations identify the
 expected processed-file locations and dataset-specific preprocessing tags.
 
+## Acquisition systems and signal preprocessing
+
+The study used two electroencephalography (EEG) datasets and two magnetoencephalography (MEG) datasets. The table distinguishes the acquisition sampling rate from the sampling rate used by the model. Input dimensions are given as channels × time points per 12-second window.
+
+| Dataset | Acquisition system and recording channels | Acquisition rate | Model input rate | Input dimensions |
+| --- | --- | ---: | ---: | ---: |
+| PKU-EEG | Days 1 and 2: NeuroScan SynAmps2, with 62 scalp EEG channels and 2 electrooculography (EOG) channels. Day 3: Neuracle NeuSen Wireless EEG/ERP, with 59 scalp EEG channels and 5 auxiliary channels. | 1,000 Hz | 250 Hz | 57 × 3,000 |
+| SparrKULee | BioSemi ActiveTwo, with 64 active silver/silver chloride (Ag/AgCl) scalp electrodes. | 8,192 Hz | 250 Hz | 64 × 3,000 |
+| SMN4Lang | Elekta-Neuromag TRIUX, a 306-channel whole-head MEG system at Peking University. | 1,000 Hz | 100 Hz | 204 × 1,200 |
+| LibriBrain | MEGIN TRIUX Neo, with 102 magnetometers and 204 planar gradiometers at the University of Oxford. | 1,000 Hz | 100 Hz | 204 × 1,200 |
+
+### EEG preprocessing
+
+**PKU-EEG.** Flagged bad channels were interpolated. We then applied notch filters at 50, 100, and 150 Hz, band-pass filtered the signals at 1–80 Hz, downsampled them to 250 Hz, and re-referenced them to the average across scalp channels. To align the electrode layouts across recording systems, we selected the 57 scalp channels common to both systems and ordered them by electrode name. Each channel was z-scored across each story and again within each window.
+
+**SparrKULee.** The EEG signals were band-pass filtered at 1–80 Hz and then downsampled to 250 Hz. All 64 scalp channels were retained and z-scored individually within each window.
+
+### MEG preprocessing
+
+**SMN4Lang.** We retained the 204 planar gradiometer channels, band-pass filtered the signals at 1–40 Hz, and resampled them to 100 Hz. Each channel was then z-scored within each window.
+
+**LibriBrain.** We retained the 204 planar gradiometer channels, applied notch filters at 50 and 100 Hz, band-pass filtered the signals at 1–40 Hz, and resampled them to 100 Hz. Each channel was z-scored across each recording and again within each window.
+
 ## Submit the paper experiments
 
 From the repository root, inspect the selected commands:
